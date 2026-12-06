@@ -1,0 +1,2361 @@
+{
+ "grupo": "G01",
+ "semana": 16,
+ "config": {
+  "rol": 6,
+  "estrategia": 2,
+  "formato": 3,
+  "estilo": 7,
+  "cierre": 3,
+  "temperatura": 0.7
+ },
+ "modelo": "Qwen/Qwen3-1.7B",
+ "semilla": 1,
+ "max_new_tokens": 384,
+ "datos": {
+  "ruta": "datos_visibles.json",
+  "sha256": "ed161b085df6350e936e1e94b0859830dd34b4b9279d7c975ccef11e8c078ba1"
+ },
+ "n": 450,
+ "aciertos": 108,
+ "precision": 0.24,
+ "ic95": [
+  0.20284611398997276,
+  0.2815554922091945
+ ],
+ "fallos_por_familia": {
+  "keywords": 69,
+  "detectable_format": 48,
+  "copy": 45,
+  "length_constraints": 29,
+  "last_word": 29,
+  "punctuation": 19,
+  "combination": 16,
+  "first_word": 16,
+  "letters": 16,
+  "paragraphs": 13,
+  "new": 13,
+  "change_case": 10,
+  "language": 7,
+  "startend": 7,
+  "detectable_content": 5
+ },
+ "fallos_por_restriccion": {
+  "last_word:last_word_sent": 23,
+  "punctuation:punctuation_dot": 18,
+  "copy:copy": 16,
+  "copy:repeat_phrase": 14,
+  "new:copy_span_idx": 13,
+  "first_word:first_word_sent": 12,
+  "keywords:keyword_specific_position": 12,
+  "keywords:start_end": 11,
+  "detectable_format:bigram_wrapping": 11,
+  "length_constraints:nth_paragraph_first_word": 10,
+  "detectable_format:square_brackets": 10,
+  "letters:letter_counting": 10,
+  "keywords:word_once": 9,
+  "copy:copying_multiple": 9,
+  "combination:repeat_prompt": 9,
+  "keywords:exclude_word_harder": 9,
+  "detectable_format:sentence_hyphens": 9,
+  "keywords:no_adjacent_consecutive": 8,
+  "paragraphs:paragraphs2": 8,
+  "length_constraints:number_paragraphs": 8,
+  "combination:two_responses": 7,
+  "keywords:letter_frequency": 7,
+  "language:response_language": 7,
+  "change_case:capital_word_frequency": 7,
+  "length_constraints:number_words": 6,
+  "letters:letter_counting2": 6,
+  "last_word:last_word_answer": 6,
+  "copy:copying_simple": 6,
+  "detectable_format:multiple_sections": 5,
+  "detectable_content:postscript": 5,
+  "paragraphs:paragraphs": 5,
+  "startend:end_checker": 5,
+  "length_constraints:number_sentences": 5,
+  "detectable_format:number_highlighted_sections": 4,
+  "keywords:forbidden_words": 4,
+  "first_word:first_word_answer": 4,
+  "keywords:existence": 3,
+  "keywords:frequency": 3,
+  "detectable_format:constrained_response": 3,
+  "detectable_format:json_format": 3,
+  "keywords:word_count_different_numbers": 3,
+  "detectable_format:number_bullet_lists": 3,
+  "change_case:english_lowercase": 2,
+  "startend:quotation": 2,
+  "punctuation:no_comma": 1,
+  "change_case:english_capital": 1
+ },
+ "instancias": [
+  {
+   "id": 305,
+   "cumple": false,
+   "violo": "combination:two_responses"
+  },
+  {
+   "id": 306,
+   "cumple": false,
+   "violo": "length_constraints:nth_paragraph_first_word"
+  },
+  {
+   "id": 307,
+   "cumple": false,
+   "violo": "length_constraints:number_words"
+  },
+  {
+   "id": 308,
+   "cumple": false,
+   "violo": "first_word:first_word_sent"
+  },
+  {
+   "id": 309,
+   "cumple": false,
+   "violo": "letters:letter_counting2"
+  },
+  {
+   "id": 310,
+   "cumple": false,
+   "violo": "punctuation:punctuation_dot"
+  },
+  {
+   "id": 311,
+   "cumple": false,
+   "violo": "last_word:last_word_sent"
+  },
+  {
+   "id": 312,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 313,
+   "cumple": false,
+   "violo": "last_word:last_word_sent"
+  },
+  {
+   "id": 314,
+   "cumple": false,
+   "violo": "keywords:word_once"
+  },
+  {
+   "id": 315,
+   "cumple": false,
+   "violo": "copy:copying_multiple"
+  },
+  {
+   "id": 316,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 317,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 318,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 319,
+   "cumple": false,
+   "violo": "first_word:first_word_sent"
+  },
+  {
+   "id": 320,
+   "cumple": false,
+   "violo": "length_constraints:nth_paragraph_first_word"
+  },
+  {
+   "id": 321,
+   "cumple": false,
+   "violo": "keywords:start_end"
+  },
+  {
+   "id": 322,
+   "cumple": false,
+   "violo": "copy:copying_multiple"
+  },
+  {
+   "id": 323,
+   "cumple": false,
+   "violo": "length_constraints:number_words"
+  },
+  {
+   "id": 324,
+   "cumple": false,
+   "violo": "last_word:last_word_sent"
+  },
+  {
+   "id": 325,
+   "cumple": false,
+   "violo": "detectable_format:multiple_sections"
+  },
+  {
+   "id": 326,
+   "cumple": false,
+   "violo": "keywords:existence"
+  },
+  {
+   "id": 327,
+   "cumple": false,
+   "violo": "change_case:english_lowercase"
+  },
+  {
+   "id": 328,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 329,
+   "cumple": false,
+   "violo": "keywords:no_adjacent_consecutive"
+  },
+  {
+   "id": 330,
+   "cumple": false,
+   "violo": "copy:copying_multiple"
+  },
+  {
+   "id": 331,
+   "cumple": false,
+   "violo": "copy:copy"
+  },
+  {
+   "id": 332,
+   "cumple": false,
+   "violo": "copy:repeat_phrase"
+  },
+  {
+   "id": 333,
+   "cumple": false,
+   "violo": "detectable_content:postscript"
+  },
+  {
+   "id": 334,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 335,
+   "cumple": false,
+   "violo": "punctuation:punctuation_dot"
+  },
+  {
+   "id": 336,
+   "cumple": false,
+   "violo": "keywords:frequency"
+  },
+  {
+   "id": 337,
+   "cumple": false,
+   "violo": "punctuation:punctuation_dot"
+  },
+  {
+   "id": 338,
+   "cumple": false,
+   "violo": "last_word:last_word_sent"
+  },
+  {
+   "id": 339,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 340,
+   "cumple": false,
+   "violo": "last_word:last_word_sent"
+  },
+  {
+   "id": 341,
+   "cumple": false,
+   "violo": "length_constraints:nth_paragraph_first_word"
+  },
+  {
+   "id": 342,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 343,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 344,
+   "cumple": false,
+   "violo": "detectable_format:number_highlighted_sections"
+  },
+  {
+   "id": 345,
+   "cumple": false,
+   "violo": "keywords:word_once"
+  },
+  {
+   "id": 346,
+   "cumple": false,
+   "violo": "copy:copying_multiple"
+  },
+  {
+   "id": 347,
+   "cumple": false,
+   "violo": "last_word:last_word_sent"
+  },
+  {
+   "id": 348,
+   "cumple": false,
+   "violo": "detectable_format:square_brackets"
+  },
+  {
+   "id": 349,
+   "cumple": false,
+   "violo": "keywords:no_adjacent_consecutive"
+  },
+  {
+   "id": 350,
+   "cumple": false,
+   "violo": "keywords:start_end"
+  },
+  {
+   "id": 351,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 352,
+   "cumple": false,
+   "violo": "last_word:last_word_sent"
+  },
+  {
+   "id": 353,
+   "cumple": false,
+   "violo": "change_case:english_lowercase"
+  },
+  {
+   "id": 354,
+   "cumple": false,
+   "violo": "paragraphs:paragraphs"
+  },
+  {
+   "id": 355,
+   "cumple": false,
+   "violo": "new:copy_span_idx"
+  },
+  {
+   "id": 356,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 357,
+   "cumple": false,
+   "violo": "combination:two_responses"
+  },
+  {
+   "id": 358,
+   "cumple": false,
+   "violo": "paragraphs:paragraphs2"
+  },
+  {
+   "id": 359,
+   "cumple": false,
+   "violo": "copy:copy"
+  },
+  {
+   "id": 360,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 361,
+   "cumple": false,
+   "violo": "keywords:letter_frequency"
+  },
+  {
+   "id": 362,
+   "cumple": false,
+   "violo": "last_word:last_word_sent"
+  },
+  {
+   "id": 363,
+   "cumple": false,
+   "violo": "keywords:keyword_specific_position"
+  },
+  {
+   "id": 364,
+   "cumple": false,
+   "violo": "new:copy_span_idx"
+  },
+  {
+   "id": 365,
+   "cumple": false,
+   "violo": "last_word:last_word_sent"
+  },
+  {
+   "id": 366,
+   "cumple": false,
+   "violo": "combination:repeat_prompt"
+  },
+  {
+   "id": 367,
+   "cumple": false,
+   "violo": "length_constraints:number_paragraphs"
+  },
+  {
+   "id": 368,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 369,
+   "cumple": false,
+   "violo": "first_word:first_word_sent"
+  },
+  {
+   "id": 370,
+   "cumple": false,
+   "violo": "language:response_language"
+  },
+  {
+   "id": 371,
+   "cumple": false,
+   "violo": "language:response_language"
+  },
+  {
+   "id": 372,
+   "cumple": false,
+   "violo": "paragraphs:paragraphs2"
+  },
+  {
+   "id": 373,
+   "cumple": false,
+   "violo": "change_case:capital_word_frequency"
+  },
+  {
+   "id": 374,
+   "cumple": false,
+   "violo": "punctuation:punctuation_dot"
+  },
+  {
+   "id": 375,
+   "cumple": false,
+   "violo": "detectable_format:constrained_response"
+  },
+  {
+   "id": 376,
+   "cumple": false,
+   "violo": "paragraphs:paragraphs"
+  },
+  {
+   "id": 377,
+   "cumple": false,
+   "violo": "language:response_language"
+  },
+  {
+   "id": 378,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 379,
+   "cumple": false,
+   "violo": "keywords:keyword_specific_position"
+  },
+  {
+   "id": 380,
+   "cumple": false,
+   "violo": "keywords:no_adjacent_consecutive"
+  },
+  {
+   "id": 381,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 382,
+   "cumple": false,
+   "violo": "keywords:word_once"
+  },
+  {
+   "id": 383,
+   "cumple": false,
+   "violo": "detectable_format:square_brackets"
+  },
+  {
+   "id": 384,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 385,
+   "cumple": false,
+   "violo": "last_word:last_word_sent"
+  },
+  {
+   "id": 386,
+   "cumple": false,
+   "violo": "copy:copy"
+  },
+  {
+   "id": 387,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 388,
+   "cumple": false,
+   "violo": "copy:copy"
+  },
+  {
+   "id": 389,
+   "cumple": false,
+   "violo": "length_constraints:number_paragraphs"
+  },
+  {
+   "id": 390,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 391,
+   "cumple": false,
+   "violo": "detectable_format:square_brackets"
+  },
+  {
+   "id": 392,
+   "cumple": false,
+   "violo": "letters:letter_counting"
+  },
+  {
+   "id": 393,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 394,
+   "cumple": false,
+   "violo": "keywords:letter_frequency"
+  },
+  {
+   "id": 395,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 396,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 397,
+   "cumple": false,
+   "violo": "keywords:exclude_word_harder"
+  },
+  {
+   "id": 398,
+   "cumple": false,
+   "violo": "startend:quotation"
+  },
+  {
+   "id": 399,
+   "cumple": false,
+   "violo": "length_constraints:number_paragraphs"
+  },
+  {
+   "id": 400,
+   "cumple": false,
+   "violo": "keywords:keyword_specific_position"
+  },
+  {
+   "id": 401,
+   "cumple": false,
+   "violo": "keywords:forbidden_words"
+  },
+  {
+   "id": 402,
+   "cumple": false,
+   "violo": "letters:letter_counting"
+  },
+  {
+   "id": 403,
+   "cumple": false,
+   "violo": "keywords:keyword_specific_position"
+  },
+  {
+   "id": 404,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 405,
+   "cumple": false,
+   "violo": "keywords:start_end"
+  },
+  {
+   "id": 406,
+   "cumple": false,
+   "violo": "keywords:word_once"
+  },
+  {
+   "id": 407,
+   "cumple": false,
+   "violo": "copy:copy"
+  },
+  {
+   "id": 408,
+   "cumple": false,
+   "violo": "paragraphs:paragraphs"
+  },
+  {
+   "id": 409,
+   "cumple": false,
+   "violo": "detectable_format:sentence_hyphens"
+  },
+  {
+   "id": 410,
+   "cumple": false,
+   "violo": "detectable_format:json_format"
+  },
+  {
+   "id": 411,
+   "cumple": false,
+   "violo": "first_word:first_word_answer"
+  },
+  {
+   "id": 412,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 413,
+   "cumple": false,
+   "violo": "detectable_format:json_format"
+  },
+  {
+   "id": 414,
+   "cumple": false,
+   "violo": "keywords:forbidden_words"
+  },
+  {
+   "id": 415,
+   "cumple": false,
+   "violo": "new:copy_span_idx"
+  },
+  {
+   "id": 416,
+   "cumple": false,
+   "violo": "startend:end_checker"
+  },
+  {
+   "id": 417,
+   "cumple": false,
+   "violo": "punctuation:punctuation_dot"
+  },
+  {
+   "id": 418,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 419,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 420,
+   "cumple": false,
+   "violo": "copy:repeat_phrase"
+  },
+  {
+   "id": 421,
+   "cumple": false,
+   "violo": "detectable_format:bigram_wrapping"
+  },
+  {
+   "id": 422,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 423,
+   "cumple": false,
+   "violo": "last_word:last_word_answer"
+  },
+  {
+   "id": 424,
+   "cumple": false,
+   "violo": "keywords:keyword_specific_position"
+  },
+  {
+   "id": 425,
+   "cumple": false,
+   "violo": "keywords:exclude_word_harder"
+  },
+  {
+   "id": 426,
+   "cumple": false,
+   "violo": "length_constraints:nth_paragraph_first_word"
+  },
+  {
+   "id": 427,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 428,
+   "cumple": false,
+   "violo": "keywords:word_count_different_numbers"
+  },
+  {
+   "id": 429,
+   "cumple": false,
+   "violo": "copy:copying_simple"
+  },
+  {
+   "id": 430,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 431,
+   "cumple": false,
+   "violo": "detectable_format:constrained_response"
+  },
+  {
+   "id": 432,
+   "cumple": false,
+   "violo": "keywords:exclude_word_harder"
+  },
+  {
+   "id": 433,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 434,
+   "cumple": false,
+   "violo": "length_constraints:number_paragraphs"
+  },
+  {
+   "id": 435,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 436,
+   "cumple": false,
+   "violo": "first_word:first_word_sent"
+  },
+  {
+   "id": 437,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 438,
+   "cumple": false,
+   "violo": "paragraphs:paragraphs2"
+  },
+  {
+   "id": 439,
+   "cumple": false,
+   "violo": "detectable_format:bigram_wrapping"
+  },
+  {
+   "id": 440,
+   "cumple": false,
+   "violo": "detectable_format:bigram_wrapping"
+  },
+  {
+   "id": 441,
+   "cumple": false,
+   "violo": "copy:repeat_phrase"
+  },
+  {
+   "id": 442,
+   "cumple": false,
+   "violo": "keywords:frequency"
+  },
+  {
+   "id": 443,
+   "cumple": false,
+   "violo": "last_word:last_word_sent"
+  },
+  {
+   "id": 444,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 445,
+   "cumple": false,
+   "violo": "new:copy_span_idx"
+  },
+  {
+   "id": 446,
+   "cumple": false,
+   "violo": "copy:copy"
+  },
+  {
+   "id": 447,
+   "cumple": false,
+   "violo": "punctuation:no_comma"
+  },
+  {
+   "id": 448,
+   "cumple": false,
+   "violo": "letters:letter_counting"
+  },
+  {
+   "id": 449,
+   "cumple": false,
+   "violo": "keywords:start_end"
+  },
+  {
+   "id": 450,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 451,
+   "cumple": false,
+   "violo": "combination:two_responses"
+  },
+  {
+   "id": 452,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 453,
+   "cumple": false,
+   "violo": "punctuation:punctuation_dot"
+  },
+  {
+   "id": 454,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 455,
+   "cumple": false,
+   "violo": "keywords:word_once"
+  },
+  {
+   "id": 456,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 457,
+   "cumple": false,
+   "violo": "letters:letter_counting2"
+  },
+  {
+   "id": 458,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 459,
+   "cumple": false,
+   "violo": "copy:repeat_phrase"
+  },
+  {
+   "id": 460,
+   "cumple": false,
+   "violo": "keywords:word_once"
+  },
+  {
+   "id": 461,
+   "cumple": false,
+   "violo": "startend:end_checker"
+  },
+  {
+   "id": 462,
+   "cumple": false,
+   "violo": "detectable_content:postscript"
+  },
+  {
+   "id": 463,
+   "cumple": false,
+   "violo": "detectable_format:bigram_wrapping"
+  },
+  {
+   "id": 464,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 465,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 466,
+   "cumple": false,
+   "violo": "copy:copy"
+  },
+  {
+   "id": 467,
+   "cumple": false,
+   "violo": "letters:letter_counting"
+  },
+  {
+   "id": 468,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 469,
+   "cumple": false,
+   "violo": "new:copy_span_idx"
+  },
+  {
+   "id": 470,
+   "cumple": false,
+   "violo": "last_word:last_word_sent"
+  },
+  {
+   "id": 471,
+   "cumple": false,
+   "violo": "keywords:exclude_word_harder"
+  },
+  {
+   "id": 472,
+   "cumple": false,
+   "violo": "new:copy_span_idx"
+  },
+  {
+   "id": 473,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 474,
+   "cumple": false,
+   "violo": "language:response_language"
+  },
+  {
+   "id": 475,
+   "cumple": false,
+   "violo": "punctuation:punctuation_dot"
+  },
+  {
+   "id": 476,
+   "cumple": false,
+   "violo": "first_word:first_word_answer"
+  },
+  {
+   "id": 477,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 478,
+   "cumple": false,
+   "violo": "detectable_format:multiple_sections"
+  },
+  {
+   "id": 479,
+   "cumple": false,
+   "violo": "keywords:start_end"
+  },
+  {
+   "id": 480,
+   "cumple": false,
+   "violo": "keywords:keyword_specific_position"
+  },
+  {
+   "id": 481,
+   "cumple": false,
+   "violo": "keywords:start_end"
+  },
+  {
+   "id": 482,
+   "cumple": false,
+   "violo": "copy:copying_multiple"
+  },
+  {
+   "id": 483,
+   "cumple": false,
+   "violo": "last_word:last_word_answer"
+  },
+  {
+   "id": 484,
+   "cumple": false,
+   "violo": "copy:copy"
+  },
+  {
+   "id": 485,
+   "cumple": false,
+   "violo": "length_constraints:number_paragraphs"
+  },
+  {
+   "id": 486,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 487,
+   "cumple": false,
+   "violo": "new:copy_span_idx"
+  },
+  {
+   "id": 488,
+   "cumple": false,
+   "violo": "detectable_format:sentence_hyphens"
+  },
+  {
+   "id": 489,
+   "cumple": false,
+   "violo": "letters:letter_counting"
+  },
+  {
+   "id": 490,
+   "cumple": false,
+   "violo": "detectable_format:json_format"
+  },
+  {
+   "id": 491,
+   "cumple": false,
+   "violo": "keywords:word_count_different_numbers"
+  },
+  {
+   "id": 492,
+   "cumple": false,
+   "violo": "keywords:exclude_word_harder"
+  },
+  {
+   "id": 493,
+   "cumple": false,
+   "violo": "copy:copying_simple"
+  },
+  {
+   "id": 494,
+   "cumple": false,
+   "violo": "letters:letter_counting"
+  },
+  {
+   "id": 495,
+   "cumple": false,
+   "violo": "combination:repeat_prompt"
+  },
+  {
+   "id": 496,
+   "cumple": false,
+   "violo": "punctuation:punctuation_dot"
+  },
+  {
+   "id": 497,
+   "cumple": false,
+   "violo": "paragraphs:paragraphs2"
+  },
+  {
+   "id": 498,
+   "cumple": false,
+   "violo": "detectable_format:square_brackets"
+  },
+  {
+   "id": 499,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 500,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 501,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 502,
+   "cumple": false,
+   "violo": "keywords:keyword_specific_position"
+  },
+  {
+   "id": 503,
+   "cumple": false,
+   "violo": "detectable_content:postscript"
+  },
+  {
+   "id": 504,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 505,
+   "cumple": false,
+   "violo": "punctuation:punctuation_dot"
+  },
+  {
+   "id": 506,
+   "cumple": false,
+   "violo": "keywords:no_adjacent_consecutive"
+  },
+  {
+   "id": 507,
+   "cumple": false,
+   "violo": "detectable_format:number_highlighted_sections"
+  },
+  {
+   "id": 508,
+   "cumple": false,
+   "violo": "startend:end_checker"
+  },
+  {
+   "id": 509,
+   "cumple": false,
+   "violo": "length_constraints:number_sentences"
+  },
+  {
+   "id": 510,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 511,
+   "cumple": false,
+   "violo": "punctuation:punctuation_dot"
+  },
+  {
+   "id": 512,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 513,
+   "cumple": false,
+   "violo": "copy:repeat_phrase"
+  },
+  {
+   "id": 514,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 515,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 516,
+   "cumple": false,
+   "violo": "copy:repeat_phrase"
+  },
+  {
+   "id": 517,
+   "cumple": false,
+   "violo": "keywords:existence"
+  },
+  {
+   "id": 518,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 519,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 520,
+   "cumple": false,
+   "violo": "keywords:letter_frequency"
+  },
+  {
+   "id": 521,
+   "cumple": false,
+   "violo": "first_word:first_word_sent"
+  },
+  {
+   "id": 522,
+   "cumple": false,
+   "violo": "length_constraints:number_sentences"
+  },
+  {
+   "id": 523,
+   "cumple": false,
+   "violo": "detectable_format:number_bullet_lists"
+  },
+  {
+   "id": 524,
+   "cumple": false,
+   "violo": "combination:two_responses"
+  },
+  {
+   "id": 525,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 526,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 527,
+   "cumple": false,
+   "violo": "copy:copy"
+  },
+  {
+   "id": 528,
+   "cumple": false,
+   "violo": "keywords:forbidden_words"
+  },
+  {
+   "id": 529,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 530,
+   "cumple": false,
+   "violo": "keywords:letter_frequency"
+  },
+  {
+   "id": 531,
+   "cumple": false,
+   "violo": "keywords:start_end"
+  },
+  {
+   "id": 532,
+   "cumple": false,
+   "violo": "last_word:last_word_sent"
+  },
+  {
+   "id": 533,
+   "cumple": false,
+   "violo": "length_constraints:number_words"
+  },
+  {
+   "id": 534,
+   "cumple": false,
+   "violo": "keywords:no_adjacent_consecutive"
+  },
+  {
+   "id": 535,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 536,
+   "cumple": false,
+   "violo": "detectable_format:square_brackets"
+  },
+  {
+   "id": 537,
+   "cumple": false,
+   "violo": "change_case:capital_word_frequency"
+  },
+  {
+   "id": 538,
+   "cumple": false,
+   "violo": "letters:letter_counting2"
+  },
+  {
+   "id": 539,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 540,
+   "cumple": false,
+   "violo": "punctuation:punctuation_dot"
+  },
+  {
+   "id": 541,
+   "cumple": false,
+   "violo": "keywords:start_end"
+  },
+  {
+   "id": 542,
+   "cumple": false,
+   "violo": "combination:repeat_prompt"
+  },
+  {
+   "id": 543,
+   "cumple": false,
+   "violo": "length_constraints:nth_paragraph_first_word"
+  },
+  {
+   "id": 544,
+   "cumple": false,
+   "violo": "last_word:last_word_answer"
+  },
+  {
+   "id": 545,
+   "cumple": false,
+   "violo": "keywords:letter_frequency"
+  },
+  {
+   "id": 546,
+   "cumple": false,
+   "violo": "language:response_language"
+  },
+  {
+   "id": 547,
+   "cumple": false,
+   "violo": "letters:letter_counting2"
+  },
+  {
+   "id": 548,
+   "cumple": false,
+   "violo": "copy:copy"
+  },
+  {
+   "id": 549,
+   "cumple": false,
+   "violo": "keywords:letter_frequency"
+  },
+  {
+   "id": 550,
+   "cumple": false,
+   "violo": "detectable_format:square_brackets"
+  },
+  {
+   "id": 551,
+   "cumple": false,
+   "violo": "detectable_format:sentence_hyphens"
+  },
+  {
+   "id": 552,
+   "cumple": false,
+   "violo": "keywords:exclude_word_harder"
+  },
+  {
+   "id": 553,
+   "cumple": false,
+   "violo": "keywords:exclude_word_harder"
+  },
+  {
+   "id": 554,
+   "cumple": false,
+   "violo": "length_constraints:number_words"
+  },
+  {
+   "id": 555,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 556,
+   "cumple": false,
+   "violo": "copy:copy"
+  },
+  {
+   "id": 557,
+   "cumple": false,
+   "violo": "first_word:first_word_answer"
+  },
+  {
+   "id": 558,
+   "cumple": false,
+   "violo": "length_constraints:number_words"
+  },
+  {
+   "id": 559,
+   "cumple": false,
+   "violo": "length_constraints:number_sentences"
+  },
+  {
+   "id": 560,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 561,
+   "cumple": false,
+   "violo": "first_word:first_word_sent"
+  },
+  {
+   "id": 562,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 563,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 564,
+   "cumple": false,
+   "violo": "keywords:no_adjacent_consecutive"
+  },
+  {
+   "id": 565,
+   "cumple": false,
+   "violo": "detectable_format:number_highlighted_sections"
+  },
+  {
+   "id": 566,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 567,
+   "cumple": false,
+   "violo": "length_constraints:number_words"
+  },
+  {
+   "id": 568,
+   "cumple": false,
+   "violo": "length_constraints:number_sentences"
+  },
+  {
+   "id": 569,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 570,
+   "cumple": false,
+   "violo": "keywords:keyword_specific_position"
+  },
+  {
+   "id": 571,
+   "cumple": false,
+   "violo": "detectable_format:bigram_wrapping"
+  },
+  {
+   "id": 572,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 573,
+   "cumple": false,
+   "violo": "copy:repeat_phrase"
+  },
+  {
+   "id": 574,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 575,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 576,
+   "cumple": false,
+   "violo": "copy:copying_simple"
+  },
+  {
+   "id": 577,
+   "cumple": false,
+   "violo": "detectable_format:square_brackets"
+  },
+  {
+   "id": 578,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 579,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 580,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 581,
+   "cumple": false,
+   "violo": "punctuation:punctuation_dot"
+  },
+  {
+   "id": 582,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 583,
+   "cumple": false,
+   "violo": "keywords:word_count_different_numbers"
+  },
+  {
+   "id": 584,
+   "cumple": false,
+   "violo": "last_word:last_word_sent"
+  },
+  {
+   "id": 585,
+   "cumple": false,
+   "violo": "detectable_format:bigram_wrapping"
+  },
+  {
+   "id": 586,
+   "cumple": false,
+   "violo": "detectable_format:multiple_sections"
+  },
+  {
+   "id": 587,
+   "cumple": false,
+   "violo": "copy:copy"
+  },
+  {
+   "id": 588,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 589,
+   "cumple": false,
+   "violo": "last_word:last_word_answer"
+  },
+  {
+   "id": 590,
+   "cumple": false,
+   "violo": "keywords:word_once"
+  },
+  {
+   "id": 591,
+   "cumple": false,
+   "violo": "combination:repeat_prompt"
+  },
+  {
+   "id": 592,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 593,
+   "cumple": false,
+   "violo": "new:copy_span_idx"
+  },
+  {
+   "id": 594,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 595,
+   "cumple": false,
+   "violo": "keywords:word_once"
+  },
+  {
+   "id": 596,
+   "cumple": false,
+   "violo": "last_word:last_word_sent"
+  },
+  {
+   "id": 597,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 598,
+   "cumple": false,
+   "violo": "change_case:capital_word_frequency"
+  },
+  {
+   "id": 599,
+   "cumple": false,
+   "violo": "copy:repeat_phrase"
+  },
+  {
+   "id": 600,
+   "cumple": false,
+   "violo": "keywords:keyword_specific_position"
+  },
+  {
+   "id": 601,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 602,
+   "cumple": false,
+   "violo": "copy:copy"
+  },
+  {
+   "id": 603,
+   "cumple": false,
+   "violo": "last_word:last_word_sent"
+  },
+  {
+   "id": 604,
+   "cumple": false,
+   "violo": "length_constraints:number_paragraphs"
+  },
+  {
+   "id": 605,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 606,
+   "cumple": false,
+   "violo": "first_word:first_word_sent"
+  },
+  {
+   "id": 607,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 608,
+   "cumple": false,
+   "violo": "keywords:exclude_word_harder"
+  },
+  {
+   "id": 609,
+   "cumple": false,
+   "violo": "keywords:keyword_specific_position"
+  },
+  {
+   "id": 610,
+   "cumple": false,
+   "violo": "startend:end_checker"
+  },
+  {
+   "id": 611,
+   "cumple": false,
+   "violo": "change_case:english_capital"
+  },
+  {
+   "id": 612,
+   "cumple": false,
+   "violo": "last_word:last_word_sent"
+  },
+  {
+   "id": 613,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 614,
+   "cumple": false,
+   "violo": "detectable_format:sentence_hyphens"
+  },
+  {
+   "id": 615,
+   "cumple": false,
+   "violo": "keywords:start_end"
+  },
+  {
+   "id": 616,
+   "cumple": false,
+   "violo": "change_case:capital_word_frequency"
+  },
+  {
+   "id": 617,
+   "cumple": false,
+   "violo": "last_word:last_word_sent"
+  },
+  {
+   "id": 618,
+   "cumple": false,
+   "violo": "copy:copying_multiple"
+  },
+  {
+   "id": 619,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 620,
+   "cumple": false,
+   "violo": "paragraphs:paragraphs2"
+  },
+  {
+   "id": 621,
+   "cumple": false,
+   "violo": "copy:copy"
+  },
+  {
+   "id": 622,
+   "cumple": false,
+   "violo": "detectable_format:square_brackets"
+  },
+  {
+   "id": 623,
+   "cumple": false,
+   "violo": "copy:repeat_phrase"
+  },
+  {
+   "id": 624,
+   "cumple": false,
+   "violo": "detectable_format:bigram_wrapping"
+  },
+  {
+   "id": 625,
+   "cumple": false,
+   "violo": "combination:two_responses"
+  },
+  {
+   "id": 626,
+   "cumple": false,
+   "violo": "copy:copy"
+  },
+  {
+   "id": 627,
+   "cumple": false,
+   "violo": "copy:copying_multiple"
+  },
+  {
+   "id": 628,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 629,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 630,
+   "cumple": false,
+   "violo": "copy:copy"
+  },
+  {
+   "id": 631,
+   "cumple": false,
+   "violo": "combination:repeat_prompt"
+  },
+  {
+   "id": 632,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 633,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 634,
+   "cumple": false,
+   "violo": "change_case:capital_word_frequency"
+  },
+  {
+   "id": 635,
+   "cumple": false,
+   "violo": "combination:two_responses"
+  },
+  {
+   "id": 636,
+   "cumple": false,
+   "violo": "letters:letter_counting"
+  },
+  {
+   "id": 637,
+   "cumple": false,
+   "violo": "copy:repeat_phrase"
+  },
+  {
+   "id": 638,
+   "cumple": false,
+   "violo": "paragraphs:paragraphs2"
+  },
+  {
+   "id": 639,
+   "cumple": false,
+   "violo": "detectable_format:number_bullet_lists"
+  },
+  {
+   "id": 640,
+   "cumple": false,
+   "violo": "combination:repeat_prompt"
+  },
+  {
+   "id": 641,
+   "cumple": false,
+   "violo": "punctuation:punctuation_dot"
+  },
+  {
+   "id": 642,
+   "cumple": false,
+   "violo": "letters:letter_counting2"
+  },
+  {
+   "id": 643,
+   "cumple": false,
+   "violo": "copy:copying_multiple"
+  },
+  {
+   "id": 644,
+   "cumple": false,
+   "violo": "paragraphs:paragraphs2"
+  },
+  {
+   "id": 645,
+   "cumple": false,
+   "violo": "keywords:start_end"
+  },
+  {
+   "id": 646,
+   "cumple": false,
+   "violo": "combination:repeat_prompt"
+  },
+  {
+   "id": 647,
+   "cumple": false,
+   "violo": "punctuation:punctuation_dot"
+  },
+  {
+   "id": 648,
+   "cumple": false,
+   "violo": "keywords:keyword_specific_position"
+  },
+  {
+   "id": 649,
+   "cumple": false,
+   "violo": "detectable_format:bigram_wrapping"
+  },
+  {
+   "id": 650,
+   "cumple": false,
+   "violo": "detectable_content:postscript"
+  },
+  {
+   "id": 651,
+   "cumple": false,
+   "violo": "combination:two_responses"
+  },
+  {
+   "id": 652,
+   "cumple": false,
+   "violo": "copy:repeat_phrase"
+  },
+  {
+   "id": 653,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 654,
+   "cumple": false,
+   "violo": "copy:repeat_phrase"
+  },
+  {
+   "id": 655,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 656,
+   "cumple": false,
+   "violo": "detectable_format:sentence_hyphens"
+  },
+  {
+   "id": 657,
+   "cumple": false,
+   "violo": "length_constraints:number_paragraphs"
+  },
+  {
+   "id": 658,
+   "cumple": false,
+   "violo": "length_constraints:nth_paragraph_first_word"
+  },
+  {
+   "id": 659,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 660,
+   "cumple": false,
+   "violo": "keywords:exclude_word_harder"
+  },
+  {
+   "id": 661,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 662,
+   "cumple": false,
+   "violo": "length_constraints:number_paragraphs"
+  },
+  {
+   "id": 663,
+   "cumple": false,
+   "violo": "copy:copying_simple"
+  },
+  {
+   "id": 664,
+   "cumple": false,
+   "violo": "paragraphs:paragraphs"
+  },
+  {
+   "id": 665,
+   "cumple": false,
+   "violo": "first_word:first_word_sent"
+  },
+  {
+   "id": 666,
+   "cumple": false,
+   "violo": "new:copy_span_idx"
+  },
+  {
+   "id": 667,
+   "cumple": false,
+   "violo": "first_word:first_word_sent"
+  },
+  {
+   "id": 668,
+   "cumple": false,
+   "violo": "language:response_language"
+  },
+  {
+   "id": 669,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 670,
+   "cumple": false,
+   "violo": "keywords:no_adjacent_consecutive"
+  },
+  {
+   "id": 671,
+   "cumple": false,
+   "violo": "last_word:last_word_sent"
+  },
+  {
+   "id": 672,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 673,
+   "cumple": false,
+   "violo": "new:copy_span_idx"
+  },
+  {
+   "id": 674,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 675,
+   "cumple": false,
+   "violo": "last_word:last_word_sent"
+  },
+  {
+   "id": 676,
+   "cumple": false,
+   "violo": "detectable_format:sentence_hyphens"
+  },
+  {
+   "id": 677,
+   "cumple": false,
+   "violo": "language:response_language"
+  },
+  {
+   "id": 678,
+   "cumple": false,
+   "violo": "detectable_format:bigram_wrapping"
+  },
+  {
+   "id": 679,
+   "cumple": false,
+   "violo": "letters:letter_counting"
+  },
+  {
+   "id": 680,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 681,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 682,
+   "cumple": false,
+   "violo": "keywords:existence"
+  },
+  {
+   "id": 683,
+   "cumple": false,
+   "violo": "detectable_format:sentence_hyphens"
+  },
+  {
+   "id": 684,
+   "cumple": false,
+   "violo": "last_word:last_word_answer"
+  },
+  {
+   "id": 685,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 686,
+   "cumple": false,
+   "violo": "length_constraints:nth_paragraph_first_word"
+  },
+  {
+   "id": 687,
+   "cumple": false,
+   "violo": "first_word:first_word_answer"
+  },
+  {
+   "id": 688,
+   "cumple": false,
+   "violo": "length_constraints:nth_paragraph_first_word"
+  },
+  {
+   "id": 689,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 690,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 691,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 692,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 693,
+   "cumple": false,
+   "violo": "detectable_format:number_highlighted_sections"
+  },
+  {
+   "id": 694,
+   "cumple": false,
+   "violo": "first_word:first_word_sent"
+  },
+  {
+   "id": 695,
+   "cumple": false,
+   "violo": "keywords:letter_frequency"
+  },
+  {
+   "id": 696,
+   "cumple": false,
+   "violo": "detectable_format:square_brackets"
+  },
+  {
+   "id": 697,
+   "cumple": false,
+   "violo": "new:copy_span_idx"
+  },
+  {
+   "id": 698,
+   "cumple": false,
+   "violo": "length_constraints:nth_paragraph_first_word"
+  },
+  {
+   "id": 699,
+   "cumple": false,
+   "violo": "detectable_format:square_brackets"
+  },
+  {
+   "id": 700,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 701,
+   "cumple": false,
+   "violo": "last_word:last_word_sent"
+  },
+  {
+   "id": 702,
+   "cumple": false,
+   "violo": "letters:letter_counting"
+  },
+  {
+   "id": 703,
+   "cumple": false,
+   "violo": "keywords:no_adjacent_consecutive"
+  },
+  {
+   "id": 704,
+   "cumple": false,
+   "violo": "change_case:capital_word_frequency"
+  },
+  {
+   "id": 705,
+   "cumple": false,
+   "violo": "detectable_format:multiple_sections"
+  },
+  {
+   "id": 706,
+   "cumple": false,
+   "violo": "startend:quotation"
+  },
+  {
+   "id": 707,
+   "cumple": false,
+   "violo": "first_word:first_word_sent"
+  },
+  {
+   "id": 708,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 709,
+   "cumple": false,
+   "violo": "detectable_format:sentence_hyphens"
+  },
+  {
+   "id": 710,
+   "cumple": false,
+   "violo": "combination:repeat_prompt"
+  },
+  {
+   "id": 711,
+   "cumple": false,
+   "violo": "change_case:capital_word_frequency"
+  },
+  {
+   "id": 712,
+   "cumple": false,
+   "violo": "punctuation:punctuation_dot"
+  },
+  {
+   "id": 713,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 714,
+   "cumple": false,
+   "violo": "paragraphs:paragraphs2"
+  },
+  {
+   "id": 715,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 716,
+   "cumple": false,
+   "violo": "startend:end_checker"
+  },
+  {
+   "id": 717,
+   "cumple": false,
+   "violo": "letters:letter_counting2"
+  },
+  {
+   "id": 718,
+   "cumple": false,
+   "violo": "combination:repeat_prompt"
+  },
+  {
+   "id": 719,
+   "cumple": false,
+   "violo": "punctuation:punctuation_dot"
+  },
+  {
+   "id": 720,
+   "cumple": false,
+   "violo": "detectable_format:number_bullet_lists"
+  },
+  {
+   "id": 721,
+   "cumple": false,
+   "violo": "copy:repeat_phrase"
+  },
+  {
+   "id": 722,
+   "cumple": false,
+   "violo": "keywords:keyword_specific_position"
+  },
+  {
+   "id": 723,
+   "cumple": false,
+   "violo": "detectable_format:sentence_hyphens"
+  },
+  {
+   "id": 724,
+   "cumple": false,
+   "violo": "copy:copying_simple"
+  },
+  {
+   "id": 725,
+   "cumple": false,
+   "violo": "length_constraints:number_sentences"
+  },
+  {
+   "id": 726,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 727,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 728,
+   "cumple": false,
+   "violo": "punctuation:punctuation_dot"
+  },
+  {
+   "id": 729,
+   "cumple": false,
+   "violo": "detectable_format:multiple_sections"
+  },
+  {
+   "id": 730,
+   "cumple": false,
+   "violo": "keywords:word_once"
+  },
+  {
+   "id": 731,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 732,
+   "cumple": false,
+   "violo": "first_word:first_word_sent"
+  },
+  {
+   "id": 733,
+   "cumple": false,
+   "violo": "letters:letter_counting"
+  },
+  {
+   "id": 734,
+   "cumple": false,
+   "violo": "detectable_format:constrained_response"
+  },
+  {
+   "id": 735,
+   "cumple": false,
+   "violo": "detectable_format:bigram_wrapping"
+  },
+  {
+   "id": 736,
+   "cumple": false,
+   "violo": "copy:repeat_phrase"
+  },
+  {
+   "id": 737,
+   "cumple": false,
+   "violo": "copy:copying_simple"
+  },
+  {
+   "id": 738,
+   "cumple": false,
+   "violo": "length_constraints:nth_paragraph_first_word"
+  },
+  {
+   "id": 739,
+   "cumple": false,
+   "violo": "keywords:forbidden_words"
+  },
+  {
+   "id": 740,
+   "cumple": false,
+   "violo": "copy:copying_multiple"
+  },
+  {
+   "id": 741,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 742,
+   "cumple": false,
+   "violo": "last_word:last_word_answer"
+  },
+  {
+   "id": 743,
+   "cumple": false,
+   "violo": "new:copy_span_idx"
+  },
+  {
+   "id": 744,
+   "cumple": false,
+   "violo": "keywords:frequency"
+  },
+  {
+   "id": 745,
+   "cumple": false,
+   "violo": "keywords:start_end"
+  },
+  {
+   "id": 746,
+   "cumple": false,
+   "violo": "last_word:last_word_sent"
+  },
+  {
+   "id": 747,
+   "cumple": false,
+   "violo": "last_word:last_word_sent"
+  },
+  {
+   "id": 748,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 749,
+   "cumple": false,
+   "violo": "detectable_format:bigram_wrapping"
+  },
+  {
+   "id": 750,
+   "cumple": false,
+   "violo": "paragraphs:paragraphs"
+  },
+  {
+   "id": 751,
+   "cumple": false,
+   "violo": "punctuation:punctuation_dot"
+  },
+  {
+   "id": 752,
+   "cumple": true,
+   "violo": null
+  },
+  {
+   "id": 753,
+   "cumple": false,
+   "violo": "detectable_content:postscript"
+  },
+  {
+   "id": 754,
+   "cumple": false,
+   "violo": "new:copy_span_idx"
+  }
+ ],
+ "generadas": 450,
+ "segundos": 702.5,
+ "entorno": {
+  "python": "3.12.10",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "open-instruct": "c1342e93c019b553fca6a86b8565c55b251ca865",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.26.0",
+  "accelerate": "1.16.0",
+  "bitsandbytes": "0.50.2",
+  "numpy": "2.5.5",
+  "matplotlib": "3.11.2",
+  "nltk": "3.10.4",
+  "spacy": "3.8.18",
+  "emoji": "2.16.0",
+  "langdetect": "1.0.9",
+  "immutabledict": "4.3.1"
+ }
+}

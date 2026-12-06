@@ -1,0 +1,136 @@
+
+== modelo
+  49 reglas, 100 instancias, Acc* = 0.67 en {'rol': 5, 'estrategia': 2, 'formato': 0, 'estilo': 6, 'cierre': 3, 'temperatura': 0.0}, Acc media = 0.154
+  → salidas\modelo.json
+
+== tabla21
+tabla21: |C| = 32768, R = 15, factible sin tope: False
+    r   |C_r|  nominal  usado  consultas  acumulado
+    0   32768        1      1      32768      32768
+    1   16384        2      2      32768      65536
+    2    8192        4      4      32768      98304
+    3    4096        8      8      32768     131072
+    4    2048       16     16      32768     163840
+    5    1024       32     32      32768     196608
+    6     512       64     64      32768     229376
+    7     256      128    100      25600     254976
+    8     128      256    100      12800     267776
+    9      64      512    100       6400     274176
+   10      32     1024    100       3200     277376
+   11      16     2048    100       1600     278976
+   12       8     4096    100        800     279776
+   13       4     8192    100        400     280176
+   14       2    16384    100        200     280376
+  OK   consultas por ronda = tabla del documento
+  OK   total 280376 = 280376
+  OK   fórmula con tope = total
+  ganadora {'rol': 1, 'estrategia': 2, 'formato': 0, 'estilo': 6, 'cierre': 3, 'temperatura': 0.0} con 64/100; óptimo (backtracking) 67/100
+  mismo B = 280376: cota Karnin 43.7, cota uniforme 4.53e+03
+  → salidas\tabla21.json
+
+== tabla22
+tabla22: |C| = 98304, R = 16, factible sin tope: False
+    r   |C_r|  nominal  usado  consultas  acumulado
+    0   98304        1      1      98304      98304
+    1   49152        2      2      98304     196608
+    2   24576        4      4      98304     294912
+    3   12288        8      8      98304     393216
+    4    6144       16     16      98304     491520
+    5    3072       32     32      98304     589824
+    6    1536       64     64      98304     688128
+    7     768      128    100      76800     764928
+    8     384      256    100      38400     803328
+    9     192      512    100      19200     822528
+   10      96     1024    100       9600     832128
+   11      48     2048    100       4800     836928
+   12      24     4096    100       2400     839328
+   13      12     8192    100       1200     840528
+   14       6    16384    100        600     841128
+   15       3    32768    100        300     841428
+  OK   consultas por ronda = tabla del documento
+  OK   total 841428 = 841428
+  OK   fórmula con tope = total
+  ganadora {'rol': 1, 'estrategia': 2, 'formato': 0, 'estilo': 6, 'cierre': 3, 'temperatura': 0.0} con 64/100; óptimo (backtracking) 67/100
+  mismo B = 841428: cota Karnin 48.4, cota uniforme 9.82e+03
+  → salidas\tabla22.json
+
+== eliminacion_tiempos
+  OK   |C|=1024: consultas medidas = fórmula con tope (8568)
+  OK   |C|=2048: consultas medidas = fórmula con tope (17336)
+  OK   |C|=4096: consultas medidas = fórmula con tope (34872)
+  OK   |C|=8192: consultas medidas = fórmula con tope (69944)
+  OK   |C|=16384: consultas medidas = fórmula con tope (140088)
+  OK   |C|=32768: consultas medidas = fórmula con tope (280376)
+  OK   |C|=98304: consultas medidas = fórmula con tope (841428)
+  tiempo ≈ 1.18e-05·R + 1.173e-08·Q(|C|) s, R² = 0.9541, error relativo máx. 18.4%
+  → salidas/eliminacion_tiempos.png
+  → salidas\eliminacion_tiempos.json
+
+== teorema231
+  sintetico m=3 K=4        |C|=     64  voraz ≥ 0.923  local ≥ 0.840  recocido ≥ 0.957  BT 67 nodos, 0.2 ms
+  sintetico m=4 K=4        |C|=    256  voraz ≥ 0.733  local ≥ 0.897  recocido ≥ 0.960  BT 163 nodos, 0.5 ms
+  sintetico m=5 K=4        |C|=   1024  voraz ≥ 0.793  local ≥ 0.800  recocido ≥ 0.968  BT 424 nodos, 1.4 ms
+  sintetico m=4 K=6        |C|=   1296  voraz ≥ 0.812  local ≥ 0.862  recocido ≥ 0.897  BT 1008 nodos, 2.9 ms
+  sintetico m=5 K=6        |C|=   7776  voraz ≥ 0.811  local ≥ 0.829  recocido ≥ 0.970  BT 3590 nodos, 10.5 ms
+  sintetico m=5 K=8        |C|=  32768  voraz ≥ 0.838  local ≥ 0.875  recocido ≥ 0.912  BT 10350 nodos, 30.0 ms
+  sintetico m=6 K=8        |C|= 262144  voraz ≥ 0.838  local ≥ 0.846  recocido ≥ 0.946  BT 48959 nodos, 225.3 ms
+  repositorio |R_i|=1      |C|=  32768  voraz ≥ 1.000  local ≥ 1.000  recocido ≥ 1.000  BT 177 nodos, 1.4 ms
+  OK   voraz ≥ OPT/2 en todas (Teorema 2.3.1)
+  OK   búsqueda local ≥ OPT/2 en todas
+  → salidas\teorema231.json
+
+== contraejemplo
+  q=  2: búsqueda local se detiene en 1 (0, 0); recocido llega a 2 (1, 1) en el paso 5 (100/100 semillas); óptimo 2
+  OK   q=2: local se queda en (A1,B1) = 1
+  OK   q=2: recocido alcanza q
+  q=  3: búsqueda local se detiene en 1 (0, 0); recocido llega a 3 (1, 1) en el paso 5 (100/100 semillas); óptimo 3
+  OK   q=3: local se queda en (A1,B1) = 1
+  OK   q=3: recocido alcanza q
+  q=  5: búsqueda local se detiene en 1 (0, 0); recocido llega a 5 (1, 1) en el paso 5 (100/100 semillas); óptimo 5
+  OK   q=5: local se queda en (A1,B1) = 1
+  OK   q=5: recocido alcanza q
+  q= 10: búsqueda local se detiene en 1 (0, 0); recocido llega a 10 (1, 1) en el paso 5 (100/100 semillas); óptimo 10
+  OK   q=10: local se queda en (A1,B1) = 1
+  OK   q=10: recocido alcanza q
+  q= 20: búsqueda local se detiene en 1 (0, 0); recocido llega a 20 (1, 1) en el paso 5 (100/100 semillas); óptimo 20
+  OK   q=20: local se queda en (A1,B1) = 1
+  OK   q=20: recocido alcanza q
+  q= 50: búsqueda local se detiene en 1 (0, 0); recocido llega a 50 (1, 1) en el paso 5 (100/100 semillas); óptimo 50
+  OK   q=50: local se queda en (A1,B1) = 1
+  OK   q=50: recocido alcanza q
+  q=100: búsqueda local se detiene en 1 (0, 0); recocido llega a 100 (1, 1) en el paso 5 (100/100 semillas); óptimo 100
+  OK   q=100: local se queda en (A1,B1) = 1
+  OK   q=100: recocido alcanza q
+  → salidas\contraejemplo.json
+
+== busqueda_tiempos
+  local (1 pasada, 41 evaluaciones): t ≈ 5.25e-05 + 4.41e-06·n, R² = 0.9985
+  recocido (E=400): t ≈ 1.18e-03 + 4.21e-05·n, R² = 0.9941
+  repositorio desde (6, 0, 6, 1, 3): local 67 en 2 pasadas, recocido 67, óptimo 67
+  → salidas/busqueda_tiempos.png
+  → salidas\busqueda_tiempos.json
+
+== bandidos
+  B=    64: óptimo uniforme 0.000  UCB1 0.000  SH 0.055  cota uniforme ≥ 0.000  arrep. 0.2517 / 0.2517
+  B=   128: óptimo uniforme 0.000  UCB1 0.010  SH 0.115  cota uniforme ≥ 0.000  arrep. 0.2361 / 0.2283
+  B=   256: óptimo uniforme 0.035  UCB1 0.090  SH 0.120  cota uniforme ≥ 0.000  arrep. 0.2186 / 0.1930
+  B=   512: óptimo uniforme 0.090  UCB1 0.280  SH 0.210  cota uniforme ≥ 0.000  arrep. 0.1869 / 0.1277
+  B=  1024: óptimo uniforme 0.265  UCB1 0.445  SH 0.305  cota uniforme ≥ 0.000  arrep. 0.1296 / 0.0857
+  B=  2048: óptimo uniforme 0.400  UCB1 0.710  SH 0.645  cota uniforme ≥ 0.000  arrep. 0.0934 / 0.0395
+  B=  4096: óptimo uniforme 0.700  UCB1 0.945  SH 0.890  cota uniforme ≥ 0.000  arrep. 0.0403 / 0.0068
+  B=  8192: óptimo uniforme 0.935  UCB1 1.000  SH 0.990  cota uniforme ≥ 0.000  arrep. 0.0080 / 0.0000
+  B= 16384: óptimo uniforme 0.995  UCB1 1.000  SH 1.000  cota uniforme ≥ 0.869  arrep. 0.0005 / 0.0000
+  B= 32768: óptimo uniforme 1.000  UCB1 1.000  SH 1.000  cota uniforme ≥ 0.996  arrep. 0.0000 / 0.0000
+  OK   la frecuencia observada del uniforme respeta la cota (con margen de muestreo)
+  → salidas/bandidos.png
+  → salidas\bandidos.json
+
+== reparto_tiempos
+  por_B uniforme: t ≈ 4.98e-07·(B+|C|), R² = 0.9984, error relativo máx. 29.1%
+  por_B ucb1    : t ≈ 2.68e-07·B·|C|, R² = 0.9964, error relativo máx. 10.4%
+  por_C uniforme: t ≈ 5.20e-07·(B+|C|), R² = 0.4324, error relativo máx. 9.3%
+  por_C ucb1    : t ≈ 2.45e-07·B·|C|, R² = 0.9984, error relativo máx. 21.1%
+  → salidas/reparto_tiempos.png
+  → salidas\reparto_tiempos.json
+
+Todas las comprobaciones pasaron.

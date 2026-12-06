@@ -1,0 +1,151 @@
+{
+ "caso": "reparto_tiempos",
+ "comando": "python casos_control.py reparto_tiempos",
+ "fecha": "2026-12-06T15:23:32",
+ "segundos": 3.6221,
+ "parametros": {
+  "semilla": 2026,
+  "repeticiones": {
+   "uniforme": 5,
+   "ucb1": 3
+  },
+  "configs": "256 sorteadas de las 32 768, p = Acc"
+ },
+ "por_B": [
+  {
+   "C": 64,
+   "B": 1024,
+   "segundos_uniforme": 0.0007636999980604742,
+   "segundos_ucb1": 0.016380900000513066,
+   "teoria_uniforme": 1088,
+   "teoria_ucb1": 65536,
+   "ajuste_uniforme": 0.0005416015201298112,
+   "ajuste_ucb1": 0.017552410850557087
+  },
+  {
+   "C": 64,
+   "B": 2048,
+   "segundos_uniforme": 0.0011235000019951258,
+   "segundos_ucb1": 0.032923000002483604,
+   "teoria_uniforme": 2112,
+   "teoria_ucb1": 131072,
+   "ajuste_uniforme": 0.0010513441273108102,
+   "ajuste_ucb1": 0.035104821701114175
+  },
+  {
+   "C": 64,
+   "B": 4096,
+   "segundos_uniforme": 0.002132100002199877,
+   "segundos_ucb1": 0.06362050000097952,
+   "teoria_uniforme": 4160,
+   "teoria_ucb1": 262144,
+   "ajuste_uniforme": 0.002070829341672808,
+   "ajuste_ucb1": 0.07020964340222835
+  },
+  {
+   "C": 64,
+   "B": 8192,
+   "segundos_uniforme": 0.004103400002350099,
+   "segundos_ucb1": 0.1312171000026865,
+   "teoria_uniforme": 8256,
+   "teoria_ucb1": 524288,
+   "ajuste_uniforme": 0.004109799770396803,
+   "ajuste_ucb1": 0.1404192868044567
+  },
+  {
+   "C": 64,
+   "B": 16384,
+   "segundos_uniforme": 0.008151500001986278,
+   "segundos_ucb1": 0.2874329000005673,
+   "teoria_uniforme": 16448,
+   "teoria_ucb1": 1048576,
+   "ajuste_uniforme": 0.008187740627844794,
+   "ajuste_ucb1": 0.2808385736089134
+  }
+ ],
+ "por_C": [
+  {
+   "C": 16,
+   "B": 4096,
+   "segundos_uniforme": 0.001983699999982491,
+   "segundos_ucb1": 0.020390099998621736,
+   "teoria_uniforme": 4112,
+   "teoria_ucb1": 65536,
+   "ajuste_uniforme": 0.002139915908067784,
+   "ajuste_ucb1": 0.01608383079172765
+  },
+  {
+   "C": 32,
+   "B": 4096,
+   "segundos_uniforme": 0.0020446999988052994,
+   "segundos_ucb1": 0.0355877000001783,
+   "teoria_uniforme": 4128,
+   "teoria_ucb1": 131072,
+   "ajuste_uniforme": 0.0021482424291108496,
+   "ajuste_ucb1": 0.0321676615834553
+  },
+  {
+   "C": 64,
+   "B": 4096,
+   "segundos_uniforme": 0.002115600000252016,
+   "segundos_ucb1": 0.06755399999747169,
+   "teoria_uniforme": 4160,
+   "teoria_ucb1": 262144,
+   "ajuste_uniforme": 0.00216489547119698,
+   "ajuste_ucb1": 0.0643353231669106
+  },
+  {
+   "C": 128,
+   "B": 4096,
+   "segundos_uniforme": 0.002261100002215244,
+   "segundos_ucb1": 0.1242978000009316,
+   "teoria_uniforme": 4224,
+   "teoria_ucb1": 524288,
+   "ajuste_uniforme": 0.0021982015553692414,
+   "ajuste_ucb1": 0.1286706463338212
+  },
+  {
+   "C": 256,
+   "B": 4096,
+   "segundos_uniforme": 0.00249670000266633,
+   "segundos_ucb1": 0.2580263999989256,
+   "teoria_uniforme": 4352,
+   "teoria_ucb1": 1048576,
+   "ajuste_uniforme": 0.002264813723713764,
+   "ajuste_ucb1": 0.2573412926676424
+  }
+ ],
+ "ajustes": {
+  "por_B_uniforme": {
+   "a": 4.977955148251942e-07,
+   "r2": 0.9983751374689851,
+   "error_relativo_max": 0.29081901073027877
+  },
+  "por_B_ucb1": {
+   "a": 2.678285347069868e-07,
+   "r2": 0.9963524064456604,
+   "error_relativo_max": 0.10356950041491945
+  },
+  "por_C_uniforme": {
+   "a": 5.204075651915817e-07,
+   "r2": 0.4323812900474576,
+   "error_relativo_max": 0.09287710926620141
+  },
+  "por_C_ucb1": {
+   "a": 2.4541978136791457e-07,
+   "r2": 0.9983773774761474,
+   "error_relativo_max": 0.2111941190668593
+  }
+ },
+ "espacio_completo": {
+  "C": 32768,
+  "uniforme": "O(B + 32768)",
+  "ucb1": "O(B · 32768), exige B ≥ 32768"
+ },
+ "entorno": {
+  "python": "3.12.10",
+  "numpy": "2.5.5",
+  "matplotlib": "3.11.2",
+  "plataforma": "Windows-11-10.0.26300-SP0"
+ }
+}

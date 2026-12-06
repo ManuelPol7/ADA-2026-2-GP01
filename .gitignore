@@ -1,0 +1,28 @@
+# Dependencias externas
+open-instruct/
+
+# Cachés, registros pesados y listados locales
+*cache*.json
+*.jsonl
+Repositorio.txt
+
+# Respaldos
+*.bak
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Generación de PDFs
+docs/build_pdf.py
+docs/estilo.css
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,305 @@
+{
+ "caso": "busqueda_tiempos",
+ "comando": "python casos_control.py busqueda_tiempos",
+ "fecha": "2026-12-06T15:23:17",
+ "segundos": 3.0563,
+ "parametros": {
+  "m": 5,
+  "K": 8,
+  "I_cronometro": 1,
+  "E_recocido": 400,
+  "tau0": 2.0,
+  "tauf": 0.05,
+  "semilla": 2026,
+  "inicial": [
+   6,
+   0,
+   6,
+   1,
+   3
+  ]
+ },
+ "filas": [
+  {
+   "n": 20,
+   "suma_reglas": 48,
+   "eval_local_por_pasada": 41,
+   "eval_recocido": 401,
+   "ops_local": 820,
+   "ops_recocido": 8020,
+   "segundos_local": 0.00013851600000634788,
+   "segundos_recocido": 0.001997259999916423,
+   "ajuste_local": 0.000140689599997131,
+   "ajuste_recocido": 0.0020260280001093613
+  },
+  {
+   "n": 40,
+   "suma_reglas": 95,
+   "eval_local_por_pasada": 41,
+   "eval_recocido": 401,
+   "ops_local": 1640,
+   "ops_recocido": 16040,
+   "segundos_local": 0.0002270479999424424,
+   "segundos_recocido": 0.0029221800003142563,
+   "ajuste_local": 0.00022886639999342135,
+   "ajuste_recocido": 0.0028688400000100936
+  },
+  {
+   "n": 60,
+   "suma_reglas": 144,
+   "eval_local_por_pasada": 41,
+   "eval_recocido": 401,
+   "ops_local": 2460,
+   "ops_recocido": 24060,
+   "segundos_local": 0.0003204100000584731,
+   "segundos_recocido": 0.003613259999838192,
+   "ajuste_local": 0.00031704319998971173,
+   "ajuste_recocido": 0.003711651999910826
+  },
+  {
+   "n": 80,
+   "suma_reglas": 195,
+   "eval_local_por_pasada": 41,
+   "eval_recocido": 401,
+   "ops_local": 3280,
+   "ops_recocido": 32080,
+   "segundos_local": 0.00041263599996455014,
+   "segundos_recocido": 0.004706299999816111,
+   "ajuste_local": 0.00040521999998600206,
+   "ajuste_recocido": 0.004554463999811558
+  },
+  {
+   "n": 100,
+   "suma_reglas": 245,
+   "eval_local_por_pasada": 41,
+   "eval_recocido": 401,
+   "ops_local": 4100,
+   "ops_recocido": 40100,
+   "segundos_local": 0.0004866059999767458,
+   "segundos_recocido": 0.005319259999669157,
+   "ajuste_local": 0.0004933967999822924,
+   "ajuste_recocido": 0.005397275999712291
+  }
+ ],
+ "ajuste": {
+  "local": {
+   "alfa": 5.2512800000840646e-05,
+   "beta": 4.408839999814518e-06,
+   "r2": 0.9984528644170748
+  },
+  "recocido": {
+   "alfa": 0.0011832160002086289,
+   "beta": 4.214059999503662e-05,
+   "r2": 0.9940532457331073
+  }
+ },
+ "calidad_repositorio": {
+  "inicial": {
+   "rol": 6,
+   "estrategia": 0,
+   "formato": 6,
+   "estilo": 1,
+   "cierre": 3,
+   "temperatura": 0.0
+  },
+  "aciertos_inicial": 29,
+  "optimo": 67,
+  "optimo_config": {
+   "rol": 5,
+   "estrategia": 2,
+   "formato": 0,
+   "estilo": 6,
+   "cierre": 3,
+   "temperatura": 0.0
+  },
+  "local": 67,
+  "local_config": {
+   "rol": 5,
+   "estrategia": 2,
+   "formato": 0,
+   "estilo": 6,
+   "cierre": 3,
+   "temperatura": 0.0
+  },
+  "local_pasadas": 2,
+  "local_evaluaciones": 81,
+  "local_traza": [
+   {
+    "pasada": 0,
+    "categoria": 0,
+    "valores": [
+     27,
+     29,
+     21,
+     21,
+     29,
+     31,
+     29,
+     27
+    ],
+    "elegida": 5,
+    "valor": 31
+   },
+   {
+    "pasada": 0,
+    "categoria": 1,
+    "valores": [
+     31,
+     29,
+     43,
+     24,
+     26,
+     33,
+     24,
+     31
+    ],
+    "elegida": 2,
+    "valor": 43
+   },
+   {
+    "pasada": 0,
+    "categoria": 2,
+    "valores": [
+     54,
+     31,
+     29,
+     31,
+     38,
+     45,
+     43,
+     43
+    ],
+    "elegida": 0,
+    "valor": 54
+   },
+   {
+    "pasada": 0,
+    "categoria": 3,
+    "valores": [
+     53,
+     54,
+     51,
+     49,
+     51,
+     46,
+     67,
+     52
+    ],
+    "elegida": 6,
+    "valor": 67
+   },
+   {
+    "pasada": 0,
+    "categoria": 4,
+    "valores": [
+     52,
+     52,
+     53,
+     67,
+     56,
+     48,
+     56,
+     51
+    ],
+    "elegida": 3,
+    "valor": 67
+   },
+   {
+    "pasada": 1,
+    "categoria": 0,
+    "valores": [
+     60,
+     64,
+     49,
+     49,
+     63,
+     67,
+     63,
+     60
+    ],
+    "elegida": 5,
+    "valor": 67
+   },
+   {
+    "pasada": 1,
+    "categoria": 1,
+    "valores": [
+     50,
+     46,
+     67,
+     40,
+     43,
+     50,
+     40,
+     49
+    ],
+    "elegida": 2,
+    "valor": 67
+   },
+   {
+    "pasada": 1,
+    "categoria": 2,
+    "valores": [
+     67,
+     42,
+     39,
+     42,
+     49,
+     57,
+     55,
+     55
+    ],
+    "elegida": 0,
+    "valor": 67
+   },
+   {
+    "pasada": 1,
+    "categoria": 3,
+    "valores": [
+     53,
+     54,
+     51,
+     49,
+     51,
+     46,
+     67,
+     52
+    ],
+    "elegida": 6,
+    "valor": 67
+   },
+   {
+    "pasada": 1,
+    "categoria": 4,
+    "valores": [
+     52,
+     52,
+     53,
+     67,
+     56,
+     48,
+     56,
+     51
+    ],
+    "elegida": 3,
+    "valor": 67
+   }
+  ],
+  "recocido": 67,
+  "recocido_config": {
+   "rol": 5,
+   "estrategia": 2,
+   "formato": 0,
+   "estilo": 6,
+   "cierre": 3,
+   "temperatura": 0.0
+  },
+  "recocido_evaluaciones": 401
+ },
+ "entorno": {
+  "python": "3.12.10",
+  "numpy": "2.5.5",
+  "matplotlib": "3.11.2",
+  "plataforma": "Windows-11-10.0.26300-SP0"
+ }
+}

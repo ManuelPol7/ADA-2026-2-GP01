@@ -1,0 +1,9 @@
+# Segunda Entrega: casos de control, pruebas y PDF (local, sin GPU). Python 3.12.
+numpy==2.5.5
+matplotlib==3.11.2
+markdown==3.11.4      # solo para compilar docs/*.md a PDF
+#
+# La búsqueda con el modelo real (proyecto_oraculo.ipynb, Colab con GPU T4) instala
+# sus propias dependencias en la celda 1 (torch, transformers, accelerate,
+# bitsandbytes>=0.46.1, open-instruct); las versiones exactas de cada corrida
+# quedan en el campo `entorno` de resumen_busqueda.json.

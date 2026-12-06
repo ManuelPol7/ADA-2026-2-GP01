@@ -1,0 +1,89 @@
+{
+ "caso": "eliminacion_tiempos",
+ "comando": "python casos_control.py eliminacion_tiempos",
+ "fecha": "2026-12-06T15:23:08",
+ "segundos": 0.6523,
+ "parametros": {
+  "n0": 1,
+  "n": 100,
+  "semilla_subconjuntos": 2026,
+  "repeticiones": 7
+ },
+ "filas": [
+  {
+   "C": 1024,
+   "consultas": 8568,
+   "teoria_con_tope": 8568,
+   "cota_sin_tope": 10240,
+   "segundos": 0.00025010000172187574,
+   "R": 10,
+   "ajuste": 0.0002189703339617412
+  },
+  {
+   "C": 2048,
+   "consultas": 17336,
+   "teoria_con_tope": 17336,
+   "cota_sin_tope": 22528,
+   "segundos": 0.0003333000022394117,
+   "R": 11,
+   "ajuste": 0.00033365861454886104
+  },
+  {
+   "C": 4096,
+   "consultas": 34872,
+   "teoria_con_tope": 34872,
+   "cota_sin_tope": 49152,
+   "segundos": 0.0004952000017510727,
+   "R": 12,
+   "ajuste": 0.0005511876342615511
+  },
+  {
+   "C": 8192,
+   "consultas": 69944,
+   "teoria_con_tope": 69944,
+   "cota_sin_tope": 106496,
+   "segundos": 0.000823300000774907,
+   "R": 13,
+   "ajuste": 0.000974398132225382
+  },
+  {
+   "C": 16384,
+   "consultas": 140088,
+   "teoria_con_tope": 140088,
+   "cota_sin_tope": 229376,
+   "segundos": 0.0018595000001369044,
+   "R": 14,
+   "ajuste": 0.0018089715866914944
+  },
+  {
+   "C": 32768,
+   "consultas": 280376,
+   "teoria_con_tope": 280376,
+   "cota_sin_tope": 491520,
+   "segundos": 0.003696499999932712,
+   "R": 15,
+   "ajuste": 0.0034662709541621694
+  },
+  {
+   "C": 98304,
+   "consultas": 841428,
+   "teoria_con_tope": 841428,
+   "cota_sin_tope": 1572864,
+   "segundos": 0.012331000001722714,
+   "R": 16,
+   "ajuste": 0.010058752889770558
+  }
+ ],
+ "ajuste": {
+  "alfa": 1.18475414615495e-05,
+  "beta": 1.1729098896620705e-08,
+  "r2": 0.9541184428931332,
+  "error_relativo_max": 0.18427111439743
+ },
+ "entorno": {
+  "python": "3.12.10",
+  "numpy": "2.5.5",
+  "matplotlib": "3.11.2",
+  "plataforma": "Windows-11-10.0.26300-SP0"
+ }
+}

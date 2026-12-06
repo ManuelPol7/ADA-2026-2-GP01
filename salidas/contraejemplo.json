@@ -1,0 +1,1239 @@
+{
+ "caso": "contraejemplo",
+ "comando": "python casos_control.py contraejemplo",
+ "fecha": "2026-12-06T15:23:14",
+ "segundos": 0.2914,
+ "parametros": {
+  "inicial": "(A1, B1)",
+  "evaluaciones_recocido": 100,
+  "tau0": 2.0,
+  "tauf": 0.05,
+  "semilla": 2026
+ },
+ "filas": [
+  {
+   "q": 2,
+   "optimo": 2,
+   "optimo_config": "(A2, B2)",
+   "local_valor": 1,
+   "local_config": [
+    0,
+    0
+   ],
+   "local_traza": [
+    {
+     "pasada": 0,
+     "categoria": 0,
+     "valores": [
+      1,
+      0
+     ],
+     "elegida": 0,
+     "valor": 1
+    },
+    {
+     "pasada": 0,
+     "categoria": 1,
+     "valores": [
+      1,
+      0
+     ],
+     "elegida": 0,
+     "valor": 1
+    }
+   ],
+   "local_evaluaciones": 5,
+   "recocido_valor": 2,
+   "recocido_config": [
+    1,
+    1
+   ],
+   "recocido_paso_mejor": 5,
+   "recocido_traza": [
+    {
+     "paso": 1,
+     "tau": 2.0,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -1,
+     "acepta": true
+    },
+    {
+     "paso": 2,
+     "tau": 1.9276,
+     "candidata": [
+      0,
+      0
+     ],
+     "valor": 1,
+     "delta": 1,
+     "acepta": true
+    },
+    {
+     "paso": 3,
+     "tau": 1.8578,
+     "candidata": [
+      0,
+      1
+     ],
+     "valor": 0,
+     "delta": -1,
+     "acepta": false
+    },
+    {
+     "paso": 4,
+     "tau": 1.7905,
+     "candidata": [
+      0,
+      1
+     ],
+     "valor": 0,
+     "delta": -1,
+     "acepta": true
+    },
+    {
+     "paso": 5,
+     "tau": 1.7256,
+     "candidata": [
+      1,
+      1
+     ],
+     "valor": 2,
+     "delta": 2,
+     "acepta": true
+    },
+    {
+     "paso": 6,
+     "tau": 1.6631,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -2,
+     "acepta": false
+    },
+    {
+     "paso": 7,
+     "tau": 1.6029,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -2,
+     "acepta": true
+    },
+    {
+     "paso": 8,
+     "tau": 1.5448,
+     "candidata": [
+      1,
+      1
+     ],
+     "valor": 2,
+     "delta": 2,
+     "acepta": true
+    },
+    {
+     "paso": 9,
+     "tau": 1.4889,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -2,
+     "acepta": false
+    },
+    {
+     "paso": 10,
+     "tau": 1.435,
+     "candidata": [
+      0,
+      1
+     ],
+     "valor": 0,
+     "delta": -2,
+     "acepta": true
+    },
+    {
+     "paso": 11,
+     "tau": 1.383,
+     "candidata": [
+      0,
+      0
+     ],
+     "valor": 1,
+     "delta": 1,
+     "acepta": true
+    },
+    {
+     "paso": 12,
+     "tau": 1.3329,
+     "candidata": [
+      0,
+      1
+     ],
+     "valor": 0,
+     "delta": -1,
+     "acepta": false
+    }
+   ],
+   "recocido_exito_100_semillas": 1.0
+  },
+  {
+   "q": 3,
+   "optimo": 3,
+   "optimo_config": "(A2, B2)",
+   "local_valor": 1,
+   "local_config": [
+    0,
+    0
+   ],
+   "local_traza": [
+    {
+     "pasada": 0,
+     "categoria": 0,
+     "valores": [
+      1,
+      0
+     ],
+     "elegida": 0,
+     "valor": 1
+    },
+    {
+     "pasada": 0,
+     "categoria": 1,
+     "valores": [
+      1,
+      0
+     ],
+     "elegida": 0,
+     "valor": 1
+    }
+   ],
+   "local_evaluaciones": 5,
+   "recocido_valor": 3,
+   "recocido_config": [
+    1,
+    1
+   ],
+   "recocido_paso_mejor": 5,
+   "recocido_traza": [
+    {
+     "paso": 1,
+     "tau": 2.0,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -1,
+     "acepta": true
+    },
+    {
+     "paso": 2,
+     "tau": 1.9276,
+     "candidata": [
+      0,
+      0
+     ],
+     "valor": 1,
+     "delta": 1,
+     "acepta": true
+    },
+    {
+     "paso": 3,
+     "tau": 1.8578,
+     "candidata": [
+      0,
+      1
+     ],
+     "valor": 0,
+     "delta": -1,
+     "acepta": false
+    },
+    {
+     "paso": 4,
+     "tau": 1.7905,
+     "candidata": [
+      0,
+      1
+     ],
+     "valor": 0,
+     "delta": -1,
+     "acepta": true
+    },
+    {
+     "paso": 5,
+     "tau": 1.7256,
+     "candidata": [
+      1,
+      1
+     ],
+     "valor": 3,
+     "delta": 3,
+     "acepta": true
+    },
+    {
+     "paso": 6,
+     "tau": 1.6631,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -3,
+     "acepta": false
+    },
+    {
+     "paso": 7,
+     "tau": 1.6029,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -3,
+     "acepta": false
+    },
+    {
+     "paso": 8,
+     "tau": 1.5448,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -3,
+     "acepta": false
+    },
+    {
+     "paso": 9,
+     "tau": 1.4889,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -3,
+     "acepta": false
+    },
+    {
+     "paso": 10,
+     "tau": 1.435,
+     "candidata": [
+      0,
+      1
+     ],
+     "valor": 0,
+     "delta": -3,
+     "acepta": true
+    },
+    {
+     "paso": 11,
+     "tau": 1.383,
+     "candidata": [
+      0,
+      0
+     ],
+     "valor": 1,
+     "delta": 1,
+     "acepta": true
+    },
+    {
+     "paso": 12,
+     "tau": 1.3329,
+     "candidata": [
+      0,
+      1
+     ],
+     "valor": 0,
+     "delta": -1,
+     "acepta": false
+    }
+   ],
+   "recocido_exito_100_semillas": 1.0
+  },
+  {
+   "q": 5,
+   "optimo": 5,
+   "optimo_config": "(A2, B2)",
+   "local_valor": 1,
+   "local_config": [
+    0,
+    0
+   ],
+   "local_traza": [
+    {
+     "pasada": 0,
+     "categoria": 0,
+     "valores": [
+      1,
+      0
+     ],
+     "elegida": 0,
+     "valor": 1
+    },
+    {
+     "pasada": 0,
+     "categoria": 1,
+     "valores": [
+      1,
+      0
+     ],
+     "elegida": 0,
+     "valor": 1
+    }
+   ],
+   "local_evaluaciones": 5,
+   "recocido_valor": 5,
+   "recocido_config": [
+    1,
+    1
+   ],
+   "recocido_paso_mejor": 5,
+   "recocido_traza": [
+    {
+     "paso": 1,
+     "tau": 2.0,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -1,
+     "acepta": true
+    },
+    {
+     "paso": 2,
+     "tau": 1.9276,
+     "candidata": [
+      0,
+      0
+     ],
+     "valor": 1,
+     "delta": 1,
+     "acepta": true
+    },
+    {
+     "paso": 3,
+     "tau": 1.8578,
+     "candidata": [
+      0,
+      1
+     ],
+     "valor": 0,
+     "delta": -1,
+     "acepta": false
+    },
+    {
+     "paso": 4,
+     "tau": 1.7905,
+     "candidata": [
+      0,
+      1
+     ],
+     "valor": 0,
+     "delta": -1,
+     "acepta": true
+    },
+    {
+     "paso": 5,
+     "tau": 1.7256,
+     "candidata": [
+      1,
+      1
+     ],
+     "valor": 5,
+     "delta": 5,
+     "acepta": true
+    },
+    {
+     "paso": 6,
+     "tau": 1.6631,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -5,
+     "acepta": false
+    },
+    {
+     "paso": 7,
+     "tau": 1.6029,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -5,
+     "acepta": false
+    },
+    {
+     "paso": 8,
+     "tau": 1.5448,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -5,
+     "acepta": false
+    },
+    {
+     "paso": 9,
+     "tau": 1.4889,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -5,
+     "acepta": false
+    },
+    {
+     "paso": 10,
+     "tau": 1.435,
+     "candidata": [
+      0,
+      1
+     ],
+     "valor": 0,
+     "delta": -5,
+     "acepta": false
+    },
+    {
+     "paso": 11,
+     "tau": 1.383,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -5,
+     "acepta": false
+    },
+    {
+     "paso": 12,
+     "tau": 1.3329,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -5,
+     "acepta": false
+    }
+   ],
+   "recocido_exito_100_semillas": 1.0
+  },
+  {
+   "q": 10,
+   "optimo": 10,
+   "optimo_config": "(A2, B2)",
+   "local_valor": 1,
+   "local_config": [
+    0,
+    0
+   ],
+   "local_traza": [
+    {
+     "pasada": 0,
+     "categoria": 0,
+     "valores": [
+      1,
+      0
+     ],
+     "elegida": 0,
+     "valor": 1
+    },
+    {
+     "pasada": 0,
+     "categoria": 1,
+     "valores": [
+      1,
+      0
+     ],
+     "elegida": 0,
+     "valor": 1
+    }
+   ],
+   "local_evaluaciones": 5,
+   "recocido_valor": 10,
+   "recocido_config": [
+    1,
+    1
+   ],
+   "recocido_paso_mejor": 5,
+   "recocido_traza": [
+    {
+     "paso": 1,
+     "tau": 2.0,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -1,
+     "acepta": true
+    },
+    {
+     "paso": 2,
+     "tau": 1.9276,
+     "candidata": [
+      0,
+      0
+     ],
+     "valor": 1,
+     "delta": 1,
+     "acepta": true
+    },
+    {
+     "paso": 3,
+     "tau": 1.8578,
+     "candidata": [
+      0,
+      1
+     ],
+     "valor": 0,
+     "delta": -1,
+     "acepta": false
+    },
+    {
+     "paso": 4,
+     "tau": 1.7905,
+     "candidata": [
+      0,
+      1
+     ],
+     "valor": 0,
+     "delta": -1,
+     "acepta": true
+    },
+    {
+     "paso": 5,
+     "tau": 1.7256,
+     "candidata": [
+      1,
+      1
+     ],
+     "valor": 10,
+     "delta": 10,
+     "acepta": true
+    },
+    {
+     "paso": 6,
+     "tau": 1.6631,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -10,
+     "acepta": false
+    },
+    {
+     "paso": 7,
+     "tau": 1.6029,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -10,
+     "acepta": false
+    },
+    {
+     "paso": 8,
+     "tau": 1.5448,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -10,
+     "acepta": false
+    },
+    {
+     "paso": 9,
+     "tau": 1.4889,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -10,
+     "acepta": false
+    },
+    {
+     "paso": 10,
+     "tau": 1.435,
+     "candidata": [
+      0,
+      1
+     ],
+     "valor": 0,
+     "delta": -10,
+     "acepta": false
+    },
+    {
+     "paso": 11,
+     "tau": 1.383,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -10,
+     "acepta": false
+    },
+    {
+     "paso": 12,
+     "tau": 1.3329,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -10,
+     "acepta": false
+    }
+   ],
+   "recocido_exito_100_semillas": 1.0
+  },
+  {
+   "q": 20,
+   "optimo": 20,
+   "optimo_config": "(A2, B2)",
+   "local_valor": 1,
+   "local_config": [
+    0,
+    0
+   ],
+   "local_traza": [
+    {
+     "pasada": 0,
+     "categoria": 0,
+     "valores": [
+      1,
+      0
+     ],
+     "elegida": 0,
+     "valor": 1
+    },
+    {
+     "pasada": 0,
+     "categoria": 1,
+     "valores": [
+      1,
+      0
+     ],
+     "elegida": 0,
+     "valor": 1
+    }
+   ],
+   "local_evaluaciones": 5,
+   "recocido_valor": 20,
+   "recocido_config": [
+    1,
+    1
+   ],
+   "recocido_paso_mejor": 5,
+   "recocido_traza": [
+    {
+     "paso": 1,
+     "tau": 2.0,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -1,
+     "acepta": true
+    },
+    {
+     "paso": 2,
+     "tau": 1.9276,
+     "candidata": [
+      0,
+      0
+     ],
+     "valor": 1,
+     "delta": 1,
+     "acepta": true
+    },
+    {
+     "paso": 3,
+     "tau": 1.8578,
+     "candidata": [
+      0,
+      1
+     ],
+     "valor": 0,
+     "delta": -1,
+     "acepta": false
+    },
+    {
+     "paso": 4,
+     "tau": 1.7905,
+     "candidata": [
+      0,
+      1
+     ],
+     "valor": 0,
+     "delta": -1,
+     "acepta": true
+    },
+    {
+     "paso": 5,
+     "tau": 1.7256,
+     "candidata": [
+      1,
+      1
+     ],
+     "valor": 20,
+     "delta": 20,
+     "acepta": true
+    },
+    {
+     "paso": 6,
+     "tau": 1.6631,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -20,
+     "acepta": false
+    },
+    {
+     "paso": 7,
+     "tau": 1.6029,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -20,
+     "acepta": false
+    },
+    {
+     "paso": 8,
+     "tau": 1.5448,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -20,
+     "acepta": false
+    },
+    {
+     "paso": 9,
+     "tau": 1.4889,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -20,
+     "acepta": false
+    },
+    {
+     "paso": 10,
+     "tau": 1.435,
+     "candidata": [
+      0,
+      1
+     ],
+     "valor": 0,
+     "delta": -20,
+     "acepta": false
+    },
+    {
+     "paso": 11,
+     "tau": 1.383,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -20,
+     "acepta": false
+    },
+    {
+     "paso": 12,
+     "tau": 1.3329,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -20,
+     "acepta": false
+    }
+   ],
+   "recocido_exito_100_semillas": 1.0
+  },
+  {
+   "q": 50,
+   "optimo": 50,
+   "optimo_config": "(A2, B2)",
+   "local_valor": 1,
+   "local_config": [
+    0,
+    0
+   ],
+   "local_traza": [
+    {
+     "pasada": 0,
+     "categoria": 0,
+     "valores": [
+      1,
+      0
+     ],
+     "elegida": 0,
+     "valor": 1
+    },
+    {
+     "pasada": 0,
+     "categoria": 1,
+     "valores": [
+      1,
+      0
+     ],
+     "elegida": 0,
+     "valor": 1
+    }
+   ],
+   "local_evaluaciones": 5,
+   "recocido_valor": 50,
+   "recocido_config": [
+    1,
+    1
+   ],
+   "recocido_paso_mejor": 5,
+   "recocido_traza": [
+    {
+     "paso": 1,
+     "tau": 2.0,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -1,
+     "acepta": true
+    },
+    {
+     "paso": 2,
+     "tau": 1.9276,
+     "candidata": [
+      0,
+      0
+     ],
+     "valor": 1,
+     "delta": 1,
+     "acepta": true
+    },
+    {
+     "paso": 3,
+     "tau": 1.8578,
+     "candidata": [
+      0,
+      1
+     ],
+     "valor": 0,
+     "delta": -1,
+     "acepta": false
+    },
+    {
+     "paso": 4,
+     "tau": 1.7905,
+     "candidata": [
+      0,
+      1
+     ],
+     "valor": 0,
+     "delta": -1,
+     "acepta": true
+    },
+    {
+     "paso": 5,
+     "tau": 1.7256,
+     "candidata": [
+      1,
+      1
+     ],
+     "valor": 50,
+     "delta": 50,
+     "acepta": true
+    },
+    {
+     "paso": 6,
+     "tau": 1.6631,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -50,
+     "acepta": false
+    },
+    {
+     "paso": 7,
+     "tau": 1.6029,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -50,
+     "acepta": false
+    },
+    {
+     "paso": 8,
+     "tau": 1.5448,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -50,
+     "acepta": false
+    },
+    {
+     "paso": 9,
+     "tau": 1.4889,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -50,
+     "acepta": false
+    },
+    {
+     "paso": 10,
+     "tau": 1.435,
+     "candidata": [
+      0,
+      1
+     ],
+     "valor": 0,
+     "delta": -50,
+     "acepta": false
+    },
+    {
+     "paso": 11,
+     "tau": 1.383,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -50,
+     "acepta": false
+    },
+    {
+     "paso": 12,
+     "tau": 1.3329,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -50,
+     "acepta": false
+    }
+   ],
+   "recocido_exito_100_semillas": 1.0
+  },
+  {
+   "q": 100,
+   "optimo": 100,
+   "optimo_config": "(A2, B2)",
+   "local_valor": 1,
+   "local_config": [
+    0,
+    0
+   ],
+   "local_traza": [
+    {
+     "pasada": 0,
+     "categoria": 0,
+     "valores": [
+      1,
+      0
+     ],
+     "elegida": 0,
+     "valor": 1
+    },
+    {
+     "pasada": 0,
+     "categoria": 1,
+     "valores": [
+      1,
+      0
+     ],
+     "elegida": 0,
+     "valor": 1
+    }
+   ],
+   "local_evaluaciones": 5,
+   "recocido_valor": 100,
+   "recocido_config": [
+    1,
+    1
+   ],
+   "recocido_paso_mejor": 5,
+   "recocido_traza": [
+    {
+     "paso": 1,
+     "tau": 2.0,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -1,
+     "acepta": true
+    },
+    {
+     "paso": 2,
+     "tau": 1.9276,
+     "candidata": [
+      0,
+      0
+     ],
+     "valor": 1,
+     "delta": 1,
+     "acepta": true
+    },
+    {
+     "paso": 3,
+     "tau": 1.8578,
+     "candidata": [
+      0,
+      1
+     ],
+     "valor": 0,
+     "delta": -1,
+     "acepta": false
+    },
+    {
+     "paso": 4,
+     "tau": 1.7905,
+     "candidata": [
+      0,
+      1
+     ],
+     "valor": 0,
+     "delta": -1,
+     "acepta": true
+    },
+    {
+     "paso": 5,
+     "tau": 1.7256,
+     "candidata": [
+      1,
+      1
+     ],
+     "valor": 100,
+     "delta": 100,
+     "acepta": true
+    },
+    {
+     "paso": 6,
+     "tau": 1.6631,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -100,
+     "acepta": false
+    },
+    {
+     "paso": 7,
+     "tau": 1.6029,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -100,
+     "acepta": false
+    },
+    {
+     "paso": 8,
+     "tau": 1.5448,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -100,
+     "acepta": false
+    },
+    {
+     "paso": 9,
+     "tau": 1.4889,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -100,
+     "acepta": false
+    },
+    {
+     "paso": 10,
+     "tau": 1.435,
+     "candidata": [
+      0,
+      1
+     ],
+     "valor": 0,
+     "delta": -100,
+     "acepta": false
+    },
+    {
+     "paso": 11,
+     "tau": 1.383,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -100,
+     "acepta": false
+    },
+    {
+     "paso": 12,
+     "tau": 1.3329,
+     "candidata": [
+      1,
+      0
+     ],
+     "valor": 0,
+     "delta": -100,
+     "acepta": false
+    }
+   ],
+   "recocido_exito_100_semillas": 1.0
+  }
+ ],
+ "entorno": {
+  "python": "3.12.10",
+  "numpy": "2.5.5",
+  "matplotlib": "3.11.2",
+  "plataforma": "Windows-11-10.0.26300-SP0"
+ }
+}

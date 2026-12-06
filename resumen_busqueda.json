@@ -1,0 +1,349 @@
+{
+ "grupo": "G01",
+ "config": {
+  "rol": 6,
+  "estrategia": 2,
+  "formato": 3,
+  "estilo": 7,
+  "cierre": 3,
+  "temperatura": 0.7
+ },
+ "semana": 16,
+ "ganador": "halving",
+ "modelo": "Qwen/Qwen3-1.7B",
+ "max_new_tokens": 384,
+ "B": 4000,
+ "semilla_modelo": 1,
+ "semilla_busqueda": 2026,
+ "parametros": {
+  "N0": 40,
+  "FINALISTAS": 6,
+  "RONDAS_SH": [
+   4,
+   8,
+   16,
+   32,
+   64,
+   100
+  ],
+  "C_UCB": 0.3,
+  "TANDA_UCB": 10,
+  "TAU_INICIAL": 0.05,
+  "TAU_FINAL": 0.005,
+  "PROB_DOBLE": 0.3,
+  "config_inicial": {
+   "rol": 6,
+   "estrategia": 0,
+   "formato": 6,
+   "estilo": 1,
+   "cierre": 3,
+   "temperatura": 0.0
+  }
+ },
+ "algoritmos": {
+  "descenso": {
+   "corrida": "09156284",
+   "B": 4000,
+   "config": {
+    "rol": 6,
+    "estrategia": 0,
+    "formato": 2,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "precision_busqueda": 0.15,
+   "n_busqueda": 40,
+   "precision": 0.15,
+   "parcial": 0.29,
+   "aciertos": 15,
+   "n": 100,
+   "candidatas": 52,
+   "consultas": 2440,
+   "generadas": 2240,
+   "segundos": 9640.1,
+   "notas": {
+    "pasadas_completas": 2,
+    "convergio": true
+   },
+   "validacion": {
+    "precision": 0.1724137931034483,
+    "aciertos": 15,
+    "n": 87,
+    "ic95": [
+     0.10736198165891472,
+     0.26517218770842366
+    ],
+    "generadas": 87
+   }
+  },
+  "halving": {
+   "corrida": "6ddfbef6",
+   "B": 4000,
+   "config": {
+    "rol": 6,
+    "estrategia": 2,
+    "formato": 3,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "precision_busqueda": 0.21875,
+   "n_busqueda": 64,
+   "precision": 0.19,
+   "parcial": 0.3183333333333333,
+   "aciertos": 19,
+   "n": 100,
+   "candidatas": 256,
+   "consultas": 3360,
+   "generadas": 2520,
+   "segundos": 10217.4,
+   "notas": {
+    "candidatas_iniciales": 256,
+    "rondas": [
+     4,
+     8,
+     16,
+     32,
+     64,
+     100
+    ]
+   },
+   "validacion": {
+    "precision": 0.20689655172413793,
+    "aciertos": 18,
+    "n": 87,
+    "ic95": [
+     0.13507251809274734,
+     0.3035106860780291
+    ],
+    "generadas": 87
+   }
+  },
+  "ucb1": {
+   "corrida": "c5852a38",
+   "B": 4000,
+   "config": {
+    "rol": 6,
+    "estrategia": 0,
+    "formato": 6,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "precision_busqueda": 0.15,
+   "n_busqueda": 100,
+   "precision": 0.15,
+   "parcial": 0.27666666666666667,
+   "aciertos": 15,
+   "n": 100,
+   "candidatas": 36,
+   "consultas": 3520,
+   "generadas": 2460,
+   "segundos": 12725.0,
+   "notas": {
+    "pasadas": 2,
+    "c": 0.3,
+    "tanda": 10
+   },
+   "validacion": {
+    "precision": 0.1724137931034483,
+    "aciertos": 15,
+    "n": 87,
+    "ic95": [
+     0.10736198165891472,
+     0.26517218770842366
+    ],
+    "generadas": 87
+   }
+  },
+  "recocido": {
+   "corrida": "c198a8a4",
+   "B": 4000,
+   "config": {
+    "rol": 6,
+    "estrategia": 0,
+    "formato": 6,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "precision_busqueda": 0.15,
+   "n_busqueda": 40,
+   "precision": 0.15,
+   "parcial": 0.27666666666666667,
+   "aciertos": 15,
+   "n": 100,
+   "candidatas": 91,
+   "consultas": 4000,
+   "generadas": 3852,
+   "segundos": 13102.7,
+   "notas": {
+    "pasos": 103,
+    "aceptadas": 31
+   },
+   "validacion": {
+    "precision": 0.1724137931034483,
+    "aciertos": 15,
+    "n": 87,
+    "ic95": [
+     0.10736198165891472,
+     0.26517218770842366
+    ],
+    "generadas": 0
+   }
+  }
+ },
+ "fallos_por_familia": {
+  "descenso": {
+   "keywords": 14,
+   "length_constraints": 3,
+   "detectable_format": 12,
+   "punctuation": 6,
+   "copy": 11,
+   "last_word": 10,
+   "letters": 2,
+   "language": 2,
+   "startend": 2,
+   "change_case": 8,
+   "new": 5,
+   "paragraphs": 3,
+   "first_word": 4,
+   "detectable_content": 1,
+   "combination": 2
+  },
+  "halving": {
+   "keywords": 16,
+   "length_constraints": 3,
+   "detectable_format": 14,
+   "startend": 2,
+   "letters": 3,
+   "copy": 12,
+   "last_word": 7,
+   "language": 2,
+   "change_case": 6,
+   "new": 5,
+   "paragraphs": 4,
+   "punctuation": 1,
+   "first_word": 4,
+   "combination": 2
+  },
+  "ucb1": {
+   "keywords": 16,
+   "length_constraints": 3,
+   "detectable_format": 9,
+   "punctuation": 7,
+   "letters": 3,
+   "copy": 12,
+   "last_word": 10,
+   "language": 3,
+   "startend": 3,
+   "change_case": 5,
+   "new": 5,
+   "first_word": 4,
+   "paragraphs": 3,
+   "combination": 2
+  },
+  "recocido": {
+   "keywords": 16,
+   "length_constraints": 3,
+   "detectable_format": 9,
+   "punctuation": 7,
+   "letters": 3,
+   "copy": 12,
+   "last_word": 10,
+   "language": 3,
+   "startend": 3,
+   "change_case": 5,
+   "new": 5,
+   "first_word": 4,
+   "paragraphs": 3,
+   "combination": 2
+  }
+ },
+ "complejidad": {
+  "n": [
+   10,
+   25,
+   50,
+   75,
+   100
+  ],
+  "consultas_pasada_descenso": [
+   380,
+   950,
+   1900,
+   2850,
+   3800
+  ],
+  "teoria_descenso": [
+   380,
+   950,
+   1900,
+   2850,
+   3800
+  ],
+  "C": [
+   16,
+   32,
+   64,
+   128,
+   256
+  ],
+  "n0": 2,
+  "halving_pedidas": [
+   128,
+   320,
+   768,
+   1792,
+   4096
+  ],
+  "teoria_pedidas": [
+   128,
+   320,
+   768,
+   1792,
+   4096
+  ],
+  "halving_pagadas": [
+   80,
+   192,
+   448,
+   1024,
+   2304
+  ],
+  "teoria_pagadas": [
+   80,
+   192,
+   448,
+   1024,
+   2304
+  ],
+  "segundos_evaluacion": [
+   17.809758250001323,
+   117.5407770999991,
+   226.50750255000094,
+   230.85781100000167,
+   414.6101110499985
+  ],
+  "ajuste_a": -1.8166533768282938,
+  "ajuste_b": 3.9092662570543983,
+  "r2": 0.9288502937452805
+ },
+ "entorno": {
+  "python": "3.12.10",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "open-instruct": "c1342e93c019b553fca6a86b8565c55b251ca865",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.26.0",
+  "accelerate": "1.16.0",
+  "bitsandbytes": "0.50.2",
+  "numpy": "2.5.5",
+  "matplotlib": "3.11.2",
+  "nltk": "3.10.4",
+  "spacy": "3.8.18",
+  "emoji": "2.16.0",
+  "langdetect": "1.0.9",
+  "immutabledict": "4.3.1"
+ }
+}

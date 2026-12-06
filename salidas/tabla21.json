@@ -1,0 +1,265 @@
+{
+ "caso": "tabla21",
+ "comando": "python casos_control.py tabla21",
+ "fecha": "2026-12-06T15:23:08",
+ "segundos": 0.0223,
+ "parametros": {
+  "n0": 1,
+  "n": 100,
+  "tam_C": 32768,
+  "con_temperatura": false,
+  "desempate": "más aciertos; empate → menor índice lexicográfico",
+  "orden_instancias": "shuffle de busqueda con semilla 2026"
+ },
+ "R": 15,
+ "factible_sin_tope": false,
+ "traza": [
+  {
+   "ronda": 0,
+   "C_r": 32768,
+   "n_nominal": 1,
+   "n_usado": 1,
+   "consultas": 32768,
+   "acumulado": 32768,
+   "mejor_aciertos": 0,
+   "corte_aciertos": 0,
+   "sobreviven": 16384
+  },
+  {
+   "ronda": 1,
+   "C_r": 16384,
+   "n_nominal": 2,
+   "n_usado": 2,
+   "consultas": 32768,
+   "acumulado": 65536,
+   "mejor_aciertos": 1,
+   "corte_aciertos": 1,
+   "sobreviven": 8192
+  },
+  {
+   "ronda": 2,
+   "C_r": 8192,
+   "n_nominal": 4,
+   "n_usado": 4,
+   "consultas": 32768,
+   "acumulado": 98304,
+   "mejor_aciertos": 3,
+   "corte_aciertos": 2,
+   "sobreviven": 4096
+  },
+  {
+   "ronda": 3,
+   "C_r": 4096,
+   "n_nominal": 8,
+   "n_usado": 8,
+   "consultas": 32768,
+   "acumulado": 131072,
+   "mejor_aciertos": 4,
+   "corte_aciertos": 3,
+   "sobreviven": 2048
+  },
+  {
+   "ronda": 4,
+   "C_r": 2048,
+   "n_nominal": 16,
+   "n_usado": 16,
+   "consultas": 32768,
+   "acumulado": 163840,
+   "mejor_aciertos": 7,
+   "corte_aciertos": 4,
+   "sobreviven": 1024
+  },
+  {
+   "ronda": 5,
+   "C_r": 1024,
+   "n_nominal": 32,
+   "n_usado": 32,
+   "consultas": 32768,
+   "acumulado": 196608,
+   "mejor_aciertos": 17,
+   "corte_aciertos": 10,
+   "sobreviven": 512
+  },
+  {
+   "ronda": 6,
+   "C_r": 512,
+   "n_nominal": 64,
+   "n_usado": 64,
+   "consultas": 32768,
+   "acumulado": 229376,
+   "mejor_aciertos": 37,
+   "corte_aciertos": 19,
+   "sobreviven": 256
+  },
+  {
+   "ronda": 7,
+   "C_r": 256,
+   "n_nominal": 128,
+   "n_usado": 100,
+   "consultas": 25600,
+   "acumulado": 254976,
+   "mejor_aciertos": 64,
+   "corte_aciertos": 36,
+   "sobreviven": 128
+  },
+  {
+   "ronda": 8,
+   "C_r": 128,
+   "n_nominal": 256,
+   "n_usado": 100,
+   "consultas": 12800,
+   "acumulado": 267776,
+   "mejor_aciertos": 64,
+   "corte_aciertos": 40,
+   "sobreviven": 64
+  },
+  {
+   "ronda": 9,
+   "C_r": 64,
+   "n_nominal": 512,
+   "n_usado": 100,
+   "consultas": 6400,
+   "acumulado": 274176,
+   "mejor_aciertos": 64,
+   "corte_aciertos": 45,
+   "sobreviven": 32
+  },
+  {
+   "ronda": 10,
+   "C_r": 32,
+   "n_nominal": 1024,
+   "n_usado": 100,
+   "consultas": 3200,
+   "acumulado": 277376,
+   "mejor_aciertos": 64,
+   "corte_aciertos": 49,
+   "sobreviven": 16
+  },
+  {
+   "ronda": 11,
+   "C_r": 16,
+   "n_nominal": 2048,
+   "n_usado": 100,
+   "consultas": 1600,
+   "acumulado": 278976,
+   "mejor_aciertos": 64,
+   "corte_aciertos": 51,
+   "sobreviven": 8
+  },
+  {
+   "ronda": 12,
+   "C_r": 8,
+   "n_nominal": 4096,
+   "n_usado": 100,
+   "consultas": 800,
+   "acumulado": 279776,
+   "mejor_aciertos": 64,
+   "corte_aciertos": 53,
+   "sobreviven": 4
+  },
+  {
+   "ronda": 13,
+   "C_r": 4,
+   "n_nominal": 8192,
+   "n_usado": 100,
+   "consultas": 400,
+   "acumulado": 280176,
+   "mejor_aciertos": 64,
+   "corte_aciertos": 60,
+   "sobreviven": 2
+  },
+  {
+   "ronda": 14,
+   "C_r": 2,
+   "n_nominal": 16384,
+   "n_usado": 100,
+   "consultas": 200,
+   "acumulado": 280376,
+   "mejor_aciertos": 64,
+   "corte_aciertos": 64,
+   "sobreviven": 1
+  }
+ ],
+ "resultado": {
+  "consultas": 280376,
+  "esperado": 280376,
+  "control_ok": true,
+  "cota_sin_tope": 491520,
+  "exhaustiva": 3276800,
+  "ganadora": {
+   "rol": 1,
+   "estrategia": 2,
+   "formato": 0,
+   "estilo": 6,
+   "cierre": 3,
+   "temperatura": 0.0
+  },
+  "aciertos_ganadora": 64,
+  "optimo_backtracking": {
+   "rol": 5,
+   "estrategia": 2,
+   "formato": 0,
+   "estilo": 6,
+   "cierre": 3,
+   "temperatura": 0.0
+  },
+  "aciertos_optimo": 67,
+  "nodos_backtracking": 161,
+  "segundos_eliminacion": 0.0035212000002502464
+ },
+ "comparacion_mismo_B": {
+  "B": 280376,
+  "m_uniforme": 8,
+  "cota_karnin": 43.74476126633189,
+  "H2": 82588.01397473796,
+  "cota_uniforme": 4528.928082768045,
+  "subconjunto_64": [
+   {
+    "B": 1024,
+    "karnin": 17.364093922074957,
+    "uniforme": 23.272783391007025
+   },
+   {
+    "B": 2048,
+    "karnin": 16.75065320748002,
+    "uniforme": 10.764636469900658
+   },
+   {
+    "B": 4096,
+    "karnin": 15.58802127095893,
+    "uniforme": 3.826534237722802
+   },
+   {
+    "B": 8192,
+    "karnin": 13.499244841326005,
+    "uniforme": 1.0202235340971249
+   },
+   {
+    "B": 16384,
+    "karnin": 10.123867293670374,
+    "uniforme": 0.1308623654794927
+   },
+   {
+    "B": 32768,
+    "karnin": 5.694038276658262,
+    "uniforme": 0.004376639317823978
+   },
+   {
+    "B": 65536,
+    "karnin": 1.8012262164471882,
+    "uniforme": 8.35128348447913e-06
+   },
+   {
+    "B": 131072,
+    "karnin": 0.18024532682314734,
+    "uniforme": 3.458414728109693e-11
+   }
+  ]
+ },
+ "entorno": {
+  "python": "3.12.10",
+  "numpy": "2.5.5",
+  "matplotlib": "3.11.2",
+  "plataforma": "Windows-11-10.0.26300-SP0"
+ }
+}

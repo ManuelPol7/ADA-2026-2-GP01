@@ -1,0 +1,689 @@
+{
+ "caso": "bandidos",
+ "comando": "python casos_control.py bandidos",
+ "fecha": "2026-12-06T15:23:28",
+ "segundos": 10.6572,
+ "parametros": {
+  "subconjunto": "LIMPIA en rol, estrategia y formato; estilo y cierre libres (8 × 8 = 64), temperatura 0.0",
+  "configs": [
+   [
+    5,
+    2,
+    0,
+    0,
+    0
+   ],
+   [
+    5,
+    2,
+    0,
+    0,
+    1
+   ],
+   [
+    5,
+    2,
+    0,
+    0,
+    2
+   ],
+   [
+    5,
+    2,
+    0,
+    0,
+    3
+   ],
+   [
+    5,
+    2,
+    0,
+    0,
+    4
+   ],
+   [
+    5,
+    2,
+    0,
+    0,
+    5
+   ],
+   [
+    5,
+    2,
+    0,
+    0,
+    6
+   ],
+   [
+    5,
+    2,
+    0,
+    0,
+    7
+   ],
+   [
+    5,
+    2,
+    0,
+    1,
+    0
+   ],
+   [
+    5,
+    2,
+    0,
+    1,
+    1
+   ],
+   [
+    5,
+    2,
+    0,
+    1,
+    2
+   ],
+   [
+    5,
+    2,
+    0,
+    1,
+    3
+   ],
+   [
+    5,
+    2,
+    0,
+    1,
+    4
+   ],
+   [
+    5,
+    2,
+    0,
+    1,
+    5
+   ],
+   [
+    5,
+    2,
+    0,
+    1,
+    6
+   ],
+   [
+    5,
+    2,
+    0,
+    1,
+    7
+   ],
+   [
+    5,
+    2,
+    0,
+    2,
+    0
+   ],
+   [
+    5,
+    2,
+    0,
+    2,
+    1
+   ],
+   [
+    5,
+    2,
+    0,
+    2,
+    2
+   ],
+   [
+    5,
+    2,
+    0,
+    2,
+    3
+   ],
+   [
+    5,
+    2,
+    0,
+    2,
+    4
+   ],
+   [
+    5,
+    2,
+    0,
+    2,
+    5
+   ],
+   [
+    5,
+    2,
+    0,
+    2,
+    6
+   ],
+   [
+    5,
+    2,
+    0,
+    2,
+    7
+   ],
+   [
+    5,
+    2,
+    0,
+    3,
+    0
+   ],
+   [
+    5,
+    2,
+    0,
+    3,
+    1
+   ],
+   [
+    5,
+    2,
+    0,
+    3,
+    2
+   ],
+   [
+    5,
+    2,
+    0,
+    3,
+    3
+   ],
+   [
+    5,
+    2,
+    0,
+    3,
+    4
+   ],
+   [
+    5,
+    2,
+    0,
+    3,
+    5
+   ],
+   [
+    5,
+    2,
+    0,
+    3,
+    6
+   ],
+   [
+    5,
+    2,
+    0,
+    3,
+    7
+   ],
+   [
+    5,
+    2,
+    0,
+    4,
+    0
+   ],
+   [
+    5,
+    2,
+    0,
+    4,
+    1
+   ],
+   [
+    5,
+    2,
+    0,
+    4,
+    2
+   ],
+   [
+    5,
+    2,
+    0,
+    4,
+    3
+   ],
+   [
+    5,
+    2,
+    0,
+    4,
+    4
+   ],
+   [
+    5,
+    2,
+    0,
+    4,
+    5
+   ],
+   [
+    5,
+    2,
+    0,
+    4,
+    6
+   ],
+   [
+    5,
+    2,
+    0,
+    4,
+    7
+   ],
+   [
+    5,
+    2,
+    0,
+    5,
+    0
+   ],
+   [
+    5,
+    2,
+    0,
+    5,
+    1
+   ],
+   [
+    5,
+    2,
+    0,
+    5,
+    2
+   ],
+   [
+    5,
+    2,
+    0,
+    5,
+    3
+   ],
+   [
+    5,
+    2,
+    0,
+    5,
+    4
+   ],
+   [
+    5,
+    2,
+    0,
+    5,
+    5
+   ],
+   [
+    5,
+    2,
+    0,
+    5,
+    6
+   ],
+   [
+    5,
+    2,
+    0,
+    5,
+    7
+   ],
+   [
+    5,
+    2,
+    0,
+    6,
+    0
+   ],
+   [
+    5,
+    2,
+    0,
+    6,
+    1
+   ],
+   [
+    5,
+    2,
+    0,
+    6,
+    2
+   ],
+   [
+    5,
+    2,
+    0,
+    6,
+    3
+   ],
+   [
+    5,
+    2,
+    0,
+    6,
+    4
+   ],
+   [
+    5,
+    2,
+    0,
+    6,
+    5
+   ],
+   [
+    5,
+    2,
+    0,
+    6,
+    6
+   ],
+   [
+    5,
+    2,
+    0,
+    6,
+    7
+   ],
+   [
+    5,
+    2,
+    0,
+    7,
+    0
+   ],
+   [
+    5,
+    2,
+    0,
+    7,
+    1
+   ],
+   [
+    5,
+    2,
+    0,
+    7,
+    2
+   ],
+   [
+    5,
+    2,
+    0,
+    7,
+    3
+   ],
+   [
+    5,
+    2,
+    0,
+    7,
+    4
+   ],
+   [
+    5,
+    2,
+    0,
+    7,
+    5
+   ],
+   [
+    5,
+    2,
+    0,
+    7,
+    6
+   ],
+   [
+    5,
+    2,
+    0,
+    7,
+    7
+   ]
+  ],
+  "p": [
+   0.4,
+   0.42,
+   0.41,
+   0.53,
+   0.44,
+   0.38,
+   0.42,
+   0.39,
+   0.4,
+   0.4,
+   0.4,
+   0.54,
+   0.43,
+   0.37,
+   0.44,
+   0.4,
+   0.38,
+   0.4,
+   0.39,
+   0.51,
+   0.42,
+   0.36,
+   0.4,
+   0.37,
+   0.37,
+   0.37,
+   0.37,
+   0.49,
+   0.4,
+   0.34,
+   0.39,
+   0.35,
+   0.38,
+   0.4,
+   0.39,
+   0.51,
+   0.42,
+   0.36,
+   0.4,
+   0.37,
+   0.34,
+   0.34,
+   0.34,
+   0.46,
+   0.37,
+   0.31,
+   0.36,
+   0.32,
+   0.52,
+   0.52,
+   0.53,
+   0.67,
+   0.56,
+   0.48,
+   0.56,
+   0.51,
+   0.39,
+   0.4,
+   0.4,
+   0.52,
+   0.43,
+   0.36,
+   0.41,
+   0.37
+  ],
+  "optimos": [
+   51
+  ],
+  "repeticiones": 200,
+  "semillas": "[2026, B, k], k < 200",
+  "salida_ucb1": "argmax p̂ (también se informa la más consultada)"
+ },
+ "filas": [
+  {
+   "B": 64,
+   "m_uniforme": 1,
+   "cota_uniforme": 58.81460437366261,
+   "cota_karnin": 17.95958228768867,
+   "frec_optimo_uniforme": 0.0,
+   "arrepentimiento_uniforme": 0.25165000000000004,
+   "frec_optimo_ucb1": 0.0,
+   "arrepentimiento_ucb1": 0.25165000000000004,
+   "frec_optimo_ucb1_mas_consultada": 0.0,
+   "arrepentimiento_ucb1_mas_consultada": 0.27,
+   "frec_optimo_sequential_halving": 0.055,
+   "arrepentimiento_sequential_halving": 0.2161,
+   "cota_inferior_uniforme": 0.0
+  },
+  {
+   "B": 128,
+   "m_uniforme": 2,
+   "cota_uniforme": 54.953106835577266,
+   "cota_karnin": 17.919255330458924,
+   "frec_optimo_uniforme": 0.0,
+   "arrepentimiento_uniforme": 0.23605000000000004,
+   "frec_optimo_ucb1": 0.01,
+   "arrepentimiento_ucb1": 0.22835,
+   "frec_optimo_ucb1_mas_consultada": 0.0,
+   "arrepentimiento_ucb1_mas_consultada": 0.23845000000000002,
+   "frec_optimo_sequential_halving": 0.115,
+   "arrepentimiento_sequential_halving": 0.1917,
+   "cota_inferior_uniforme": 0.0
+  },
+  {
+   "B": 256,
+   "m_uniforme": 4,
+   "cota_uniforme": 48.096001213258646,
+   "cota_karnin": 17.838872866565584,
+   "frec_optimo_uniforme": 0.035,
+   "arrepentimiento_uniforme": 0.21860000000000002,
+   "frec_optimo_ucb1": 0.09,
+   "arrepentimiento_ucb1": 0.193,
+   "frec_optimo_ucb1_mas_consultada": 0.065,
+   "arrepentimiento_ucb1_mas_consultada": 0.20115000000000002,
+   "frec_optimo_sequential_halving": 0.12,
+   "arrepentimiento_sequential_halving": 0.17190000000000005,
+   "cota_inferior_uniforme": 0.0
+  },
+  {
+   "B": 512,
+   "m_uniforme": 8,
+   "cota_uniforme": 37.226043290748365,
+   "cota_karnin": 17.679188063860547,
+   "frec_optimo_uniforme": 0.09,
+   "arrepentimiento_uniforme": 0.18685000000000002,
+   "frec_optimo_ucb1": 0.28,
+   "arrepentimiento_ucb1": 0.12765,
+   "frec_optimo_ucb1_mas_consultada": 0.255,
+   "arrepentimiento_ucb1_mas_consultada": 0.13745000000000002,
+   "frec_optimo_sequential_halving": 0.21,
+   "arrepentimiento_sequential_halving": 0.13695000000000002,
+   "cota_inferior_uniforme": 0.0
+  },
+  {
+   "B": 1024,
+   "m_uniforme": 16,
+   "cota_uniforme": 23.272783391007025,
+   "cota_karnin": 17.364093922074957,
+   "frec_optimo_uniforme": 0.265,
+   "arrepentimiento_uniforme": 0.12955000000000003,
+   "frec_optimo_ucb1": 0.445,
+   "arrepentimiento_ucb1": 0.0857,
+   "frec_optimo_ucb1_mas_consultada": 0.435,
+   "arrepentimiento_ucb1_mas_consultada": 0.08795000000000001,
+   "frec_optimo_sequential_halving": 0.305,
+   "arrepentimiento_sequential_halving": 0.10490000000000002,
+   "cota_inferior_uniforme": 0.0
+  },
+  {
+   "B": 2048,
+   "m_uniforme": 32,
+   "cota_uniforme": 10.764636469900658,
+   "cota_karnin": 16.75065320748002,
+   "frec_optimo_uniforme": 0.4,
+   "arrepentimiento_uniforme": 0.09335,
+   "frec_optimo_ucb1": 0.71,
+   "arrepentimiento_ucb1": 0.039450000000000006,
+   "frec_optimo_ucb1_mas_consultada": 0.705,
+   "arrepentimiento_ucb1_mas_consultada": 0.04025,
+   "frec_optimo_sequential_halving": 0.645,
+   "arrepentimiento_sequential_halving": 0.04655,
+   "cota_inferior_uniforme": 0.0
+  },
+  {
+   "B": 4096,
+   "m_uniforme": 64,
+   "cota_uniforme": 3.826534237722802,
+   "cota_karnin": 15.58802127095893,
+   "frec_optimo_uniforme": 0.7,
+   "arrepentimiento_uniforme": 0.04025,
+   "frec_optimo_ucb1": 0.945,
+   "arrepentimiento_ucb1": 0.0068,
+   "frec_optimo_ucb1_mas_consultada": 0.945,
+   "arrepentimiento_ucb1_mas_consultada": 0.0068,
+   "frec_optimo_sequential_halving": 0.89,
+   "arrepentimiento_sequential_halving": 0.0136,
+   "cota_inferior_uniforme": 0.0
+  },
+  {
+   "B": 8192,
+   "m_uniforme": 128,
+   "cota_uniforme": 1.0202235340971249,
+   "cota_karnin": 13.499244841326005,
+   "frec_optimo_uniforme": 0.935,
+   "arrepentimiento_uniforme": 0.008,
+   "frec_optimo_ucb1": 1.0,
+   "arrepentimiento_ucb1": 0.0,
+   "frec_optimo_ucb1_mas_consultada": 1.0,
+   "arrepentimiento_ucb1_mas_consultada": 0.0,
+   "frec_optimo_sequential_halving": 0.99,
+   "arrepentimiento_sequential_halving": 0.00125,
+   "cota_inferior_uniforme": 0.0
+  },
+  {
+   "B": 16384,
+   "m_uniforme": 256,
+   "cota_uniforme": 0.1308623654794927,
+   "cota_karnin": 10.123867293670374,
+   "frec_optimo_uniforme": 0.995,
+   "arrepentimiento_uniforme": 0.0005499999999999999,
+   "frec_optimo_ucb1": 1.0,
+   "arrepentimiento_ucb1": 0.0,
+   "frec_optimo_ucb1_mas_consultada": 1.0,
+   "arrepentimiento_ucb1_mas_consultada": 0.0,
+   "frec_optimo_sequential_halving": 1.0,
+   "arrepentimiento_sequential_halving": 0.0,
+   "cota_inferior_uniforme": 0.8691376345205073
+  },
+  {
+   "B": 32768,
+   "m_uniforme": 512,
+   "cota_uniforme": 0.004376639317823978,
+   "cota_karnin": 5.694038276658262,
+   "frec_optimo_uniforme": 1.0,
+   "arrepentimiento_uniforme": 0.0,
+   "frec_optimo_ucb1": 1.0,
+   "arrepentimiento_ucb1": 0.0,
+   "frec_optimo_ucb1_mas_consultada": 1.0,
+   "arrepentimiento_ucb1_mas_consultada": 0.0,
+   "frec_optimo_sequential_halving": 1.0,
+   "arrepentimiento_sequential_halving": 0.0,
+   "cota_inferior_uniforme": 0.995623360682176
+  }
+ ],
+ "entorno": {
+  "python": "3.12.10",
+  "numpy": "2.5.5",
+  "matplotlib": "3.11.2",
+  "plataforma": "Windows-11-10.0.26300-SP0"
+ }
+}
