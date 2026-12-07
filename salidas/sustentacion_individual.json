@@ -1,0 +1,265 @@
+{
+ "integrante": "Manuel Portilla",
+ "grupo": "G01",
+ "rama": "Sustentacion_individual_Manuel_Portilla",
+ "instancias": 100,
+ "busqueda_local": {
+  "variante": "Búsqueda local + Regla 1",
+  "espacio": 32768,
+  "inicial": [
+   6,
+   0,
+   6,
+   1,
+   3
+  ],
+  "antes_regla1": {
+   "config": [
+    5,
+    2,
+    0,
+    6,
+    3
+   ],
+   "aciertos": 67,
+   "pasadas": 2,
+   "evaluaciones": 81
+  },
+  "regla1": [
+   {
+    "pasada": 0,
+    "probados": 35,
+    "valor_pasada": 67,
+    "aceptado": false,
+    "config": [
+     5,
+     2,
+     0,
+     6,
+     3
+    ]
+   },
+   {
+    "pasada": 1,
+    "probados": 35,
+    "valor_pasada": 67,
+    "aceptado": false,
+    "config": [
+     5,
+     2,
+     0,
+     6,
+     3
+    ]
+   }
+  ],
+  "final": {
+   "rol": 5,
+   "estrategia": 2,
+   "formato": 0,
+   "estilo": 6,
+   "cierre": 3,
+   "temperatura": 0.0
+  },
+  "aciertos_final": 67,
+  "precision_final": 0.67,
+  "pasadas": 2,
+  "evaluaciones": 151,
+  "traza": [
+   {
+    "pasada": 0,
+    "categoria": 0,
+    "valores": [
+     27,
+     29,
+     21,
+     21,
+     29,
+     31,
+     29,
+     27
+    ],
+    "elegida": 5,
+    "valor": 31
+   },
+   {
+    "pasada": 0,
+    "categoria": 1,
+    "valores": [
+     31,
+     29,
+     43,
+     24,
+     26,
+     33,
+     24,
+     31
+    ],
+    "elegida": 2,
+    "valor": 43
+   },
+   {
+    "pasada": 0,
+    "categoria": 2,
+    "valores": [
+     54,
+     31,
+     29,
+     31,
+     38,
+     45,
+     43,
+     43
+    ],
+    "elegida": 0,
+    "valor": 54
+   },
+   {
+    "pasada": 0,
+    "categoria": 3,
+    "valores": [
+     53,
+     54,
+     51,
+     49,
+     51,
+     46,
+     67,
+     52
+    ],
+    "elegida": 6,
+    "valor": 67
+   },
+   {
+    "pasada": 0,
+    "categoria": 4,
+    "valores": [
+     52,
+     52,
+     53,
+     67,
+     56,
+     48,
+     56,
+     51
+    ],
+    "elegida": 3,
+    "valor": 67
+   },
+   {
+    "pasada": 1,
+    "categoria": 0,
+    "valores": [
+     60,
+     64,
+     49,
+     49,
+     63,
+     67,
+     63,
+     60
+    ],
+    "elegida": 5,
+    "valor": 67
+   },
+   {
+    "pasada": 1,
+    "categoria": 1,
+    "valores": [
+     50,
+     46,
+     67,
+     40,
+     43,
+     50,
+     40,
+     49
+    ],
+    "elegida": 2,
+    "valor": 67
+   },
+   {
+    "pasada": 1,
+    "categoria": 2,
+    "valores": [
+     67,
+     42,
+     39,
+     42,
+     49,
+     57,
+     55,
+     55
+    ],
+    "elegida": 0,
+    "valor": 67
+   },
+   {
+    "pasada": 1,
+    "categoria": 3,
+    "valores": [
+     53,
+     54,
+     51,
+     49,
+     51,
+     46,
+     67,
+     52
+    ],
+    "elegida": 6,
+    "valor": 67
+   },
+   {
+    "pasada": 1,
+    "categoria": 4,
+    "valores": [
+     52,
+     52,
+     53,
+     67,
+     56,
+     48,
+     56,
+     51
+    ],
+    "elegida": 3,
+    "valor": 67
+   }
+  ]
+ },
+ "backtracking_temperatura": {
+  "variante": "Backtracking con temperatura + Regla 1",
+  "espacio": 98304,
+  "antes_regla1": {
+   "config": {
+    "rol": 5,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "aciertos": 67
+  },
+  "arbol": {
+   "nodos": 194,
+   "hojas": 33,
+   "podas": 130
+  },
+  "regla1": {
+   "probados": 37,
+   "mejoras": []
+  },
+  "final": {
+   "rol": 5,
+   "estrategia": 2,
+   "formato": 0,
+   "estilo": 6,
+   "cierre": 3,
+   "temperatura": 0.0
+  },
+  "aciertos_final": 67,
+  "precision_final": 0.67
+ }
+}

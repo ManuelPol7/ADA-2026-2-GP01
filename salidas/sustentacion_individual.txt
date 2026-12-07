@@ -1,0 +1,55 @@
+==============================================================================
+  SUSTENTACIÓN INDIVIDUAL · AYD 2026-II · G1 ORÁCULO
+==============================================================================
+  Integrante : Manuel Portilla
+  Grupo      : G01 (equipo de 1 persona)
+  Rama       : Sustentacion_individual_Manuel_Portilla
+  Regla      : Regla 1 en la 2.ª y 3.ª columna de la Tabla 1
+  Datos      : 100 instancias de búsqueda de datos_visibles.json (modelo_reglas.py)
+  Fecha      : 2026-12-07 09:45:29
+==============================================================================
+  VARIANTE A · Búsqueda local por coordenadas + Regla 1 (busqueda_local.py)
+  Espacio: 32 768 configuraciones (temperatura 0.0)
+------------------------------------------------------------------------------
+  Punto inicial (casos_control.INICIAL): (6, 0, 6, 1, 3)  ->  29/100
+  Antes de Regla 1 (descenso original) : (5, 2, 0, 6, 3)  ->  67/100 = 67.0 %  [2 pasadas, 81 evaluaciones]
+------------------------------------------------------------------------------
+  Regla 1 al final de cada pasada (índice nuevo en cualquier ranura):
+    pasada probados valor pasada aceptado  cambio                 valor
+         0       35           67       no  ninguno sube              67
+         1       35           67       no  ninguno sube              67
+------------------------------------------------------------------------------
+  CONFIGURACIÓN GANADORA FINAL  [2 pasadas, 151 evaluaciones]
+    ranura        índice
+    ------------ -------
+    rol                5
+    estrategia         2
+    formato            0
+    estilo             6
+    cierre             3
+    temperatura      0.0
+  Tupla: (5, 2, 0, 6, 3)  ->  Precisión final: 67/100 = 67.0 %
+==============================================================================
+  VARIANTE B · Backtracking con temperatura + Regla 1 (backtracking.py)
+  Espacio: 98 304 configuraciones (8^5 x 3 temperaturas: 0.0, 0.3, 0.7)
+------------------------------------------------------------------------------
+  Antes de Regla 1 (mejor del árbol)   : (5, 2, 0, 6, 3, 0) temp 0.0  ->  67/100 = 67.0 %
+  Árbol: 194 nodos, 33 hojas, 130 podas
+------------------------------------------------------------------------------
+  Regla 1 sobre la mejor del árbol (una ranura, temperatura incluida):
+    Cambios probados: 37  (5 ranuras x 7 + temperatura x 2 = 37 por ronda)
+    Cambios aceptados: 0 (ninguno sube la precisión: el árbol ya devuelve el óptimo exacto)
+------------------------------------------------------------------------------
+  CONFIGURACIÓN GANADORA FINAL
+    ranura        índice
+    ------------ -------
+    rol                5
+    estrategia         2
+    formato            0
+    estilo             6
+    cierre             3
+    temperatura      0.0
+  Tupla: (5, 2, 0, 6, 3, 0)  ->  Precisión final: 67/100 = 67.0 %
+==============================================================================
+  Tiempo: búsqueda local 0.002 s | backtracking 0.001 s
+==============================================================================

@@ -21,10 +21,12 @@ import random
 import time
 
 
-def busqueda_local(modelo, inicial, max_pasadas=None, instancias=None):
+def busqueda_local(modelo, inicial, max_pasadas=None, instancias=None, regla1=True):
+    """Descenso por coordenadas. Con `regla1`, al final de cada pasada se prueba además un
+    índice nuevo en cualquier ranura y se acepta el cambio que más suba la precisión."""
     actual = list(inicial[: modelo.m])
     valor = modelo.aciertos(tuple(actual), instancias)
-    evaluaciones, pasadas, traza = 1, 0, []
+    evaluaciones, pasadas, traza, cambios_regla1 = 1, 0, [], []
     while max_pasadas is None or pasadas < max_pasadas:
         mejoro = False
         for j in range(modelo.m):
@@ -40,11 +42,36 @@ def busqueda_local(modelo, inicial, max_pasadas=None, instancias=None):
                 valor, mejoro = mejor, True
             traza.append({"pasada": pasadas, "categoria": j, "valores": valores,
                           "elegida": actual[j], "valor": valor})
+
+        # Regla 1: terminada la pasada, se prueba un índice nuevo en cualquier ranura.
+        if regla1:
+            valor_pasada, mejor_cambio, mejor_valor, probados = valor, None, valor, 0
+            for j in range(modelo.m):
+                for d in range(len(modelo.cubre[j])):
+                    if d == actual[j]:
+                        continue
+                    prueba = actual[:]
+                    prueba[j] = d
+                    v = modelo.aciertos(tuple(prueba), instancias)
+                    evaluaciones += 1
+                    probados += 1
+                    if v > mejor_valor:          # solo mejora estricta; empate → el primero
+                        mejor_cambio, mejor_valor = (j, d), v
+            registro = {"pasada": pasadas, "probados": probados, "valor_pasada": valor_pasada,
+                        "aceptado": mejor_cambio is not None}
+            if mejor_cambio is not None:
+                j, d = mejor_cambio
+                registro.update({"ranura": j, "de": actual[j], "a": d, "valor": mejor_valor})
+                actual[j], valor, mejoro = d, mejor_valor, True
+            registro["config"] = tuple(actual)
+            cambios_regla1.append(registro)
+
         pasadas += 1
         if not mejoro:
             break
     return {"config": tuple(actual), "aciertos": valor, "evaluaciones": evaluaciones,
-            "pasadas": pasadas, "convergio": not mejoro, "traza": traza}
+            "pasadas": pasadas, "convergio": not mejoro, "traza": traza,
+            "regla1": cambios_regla1}
 
 
 def recocido(modelo, inicial, evaluaciones=400, tau0=2.0, tauf=0.05, semilla=0,

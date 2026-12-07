@@ -13,11 +13,13 @@ cota supone que no quita ninguna.
 import numpy as np
 
 
-def backtracking(modelo, con_temperatura=False):
+def backtracking(modelo, con_temperatura=False, regla1=True):
     """Devuelve dict con la configuración óptima, sus aciertos y los nodos visitados.
 
     Desempate: entre óptimos empatados queda el primero en orden lexicográfico
     (solo se reemplaza al mejor con una mejora estricta).
+    Con `regla1`, sobre la mejor del árbol se prueba cambiar el índice de una ranura
+    (temperatura incluida) y se acepta el cambio que suba la precisión, hasta que ninguno suba.
     """
     m = modelo.m
     dims = modelo.dimensiones(con_temperatura)
@@ -54,4 +56,32 @@ def backtracking(modelo, con_temperatura=False):
             visitar(j + 1, s | modelo.cubre[j][d] if j < m else s)
 
     visitar(0, 0)
-    return {**mejor, **cuenta, "espacio": int(np.prod(dims))}
+    config_arbol, aciertos_arbol = mejor["config"], mejor["aciertos"]
+
+    # Regla 1: cambiar el índice de una sola ranura (temperatura incluida) sobre la mejor
+    # del árbol; se acepta el cambio que más suba la precisión y se repite.
+    probados, mejoras = 0, []
+    while regla1:
+        base = list(mejor["config"])
+        mejor_cambio, mejor_valor = None, mejor["aciertos"]
+        for j in range(len(dims)):
+            for d in range(dims[j]):
+                if d == base[j]:
+                    continue
+                prueba = base[:]
+                prueba[j] = d
+                v = modelo.aciertos(tuple(prueba))
+                probados += 1
+                if v > mejor_valor:              # solo mejora estricta; empate → el primero
+                    mejor_cambio, mejor_valor = (j, d), v
+        if mejor_cambio is None:
+            break
+        j, d = mejor_cambio
+        base[j] = d
+        mejoras.append({"ranura": j, "de": mejor["config"][j], "a": d, "config": tuple(base),
+                        "aciertos_antes": mejor["aciertos"], "aciertos": mejor_valor})
+        mejor["aciertos"], mejor["config"] = mejor_valor, tuple(base)
+
+    return {**mejor, **cuenta, "espacio": int(np.prod(dims)),
+            "config_arbol": config_arbol, "aciertos_arbol": aciertos_arbol,
+            "regla1": {"probados": probados, "mejoras": mejoras}}
