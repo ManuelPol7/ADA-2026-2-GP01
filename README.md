@@ -9,7 +9,7 @@ El planteamiento, `oraculo.py`, `ayudas.py` y `datos_visibles.json` son del [rep
 | Notebook | Colab |
 |---|---|
 | Proyecto (`proyecto_oraculo.ipynb`) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1xuV1hACFirTdxL8O_nWV4zqjGIcqDC5X?usp=sharing) |
-| Evaluación privada (`evaluacion_privada.ipynb`) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](URL_COLAB_EVALUACION) |
+| Evaluación privada (`evaluacion_privada.ipynb`) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1DPF_ESfH8Dwfg2OhUsZRGxXdHjpXSxou?usp=sharing) |
 
 ## Estado
 
