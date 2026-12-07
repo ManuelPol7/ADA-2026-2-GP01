@@ -4,9 +4,12 @@ Proyecto semestral 2026-2 de Análisis y Diseño de Algoritmos. Buscamos la conf
 
 Una configuración elige una de 8 opciones en cada una de 5 ranuras, más una de 3 temperaturas: 8⁵ · 3 = **98 304** combinaciones. Una instancia vale 1 solo si la respuesta cumple **todas** sus restricciones.
 
+El planteamiento, `oraculo.py`, `ayudas.py` y `datos_visibles.json` son del [repositorio del curso](https://github.com/DanielMelo404/Proyecto-Oraculo-AyD) y están sin modificar.
+
 | Notebook | Colab |
 |---|---|
-| Proyecto | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ManuelPol7/ADA-2026-2-GP01/blob/main/proyecto_oraculo.ipynb) |
+| Proyecto (`proyecto_oraculo.ipynb`) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](URL_COLAB_PROYECTO) |
+| Evaluación privada (`evaluacion_privada.ipynb`) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](URL_COLAB_EVALUACION) |
 
 ## Estado
 
